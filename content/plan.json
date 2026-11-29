@@ -73,9 +73,10 @@
     "pillar": "Queue",
     "hook": "Metro ka darwaza khula. Andar ya bahar pehle?",
     "habit": "Pehle utarne do, phir chadho",
-    "status": "todo",
-    "buffer_post_id": null,
-    "instagram_url": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0c084bddde5ee10f1d7d3b",
+    "instagram_url": null,
+    "scheduled_for": "2026-11-30T19:00:00+05:30"
   },
   {
     "n": 9,
