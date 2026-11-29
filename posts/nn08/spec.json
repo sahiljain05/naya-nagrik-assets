@@ -1,0 +1,73 @@
+{
+ "out": "posts/nn08",
+ "slug": "nn08",
+ "series": "Naya Nagrik #08",
+ "slides": [
+  {
+   "panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/5666f8fc-d516-56a2-8ebc-7e793930fcaa/scratchpad/raw08/p01.png",
+   "title": "Metro ka darwaza khula. Andar ya bahar pehle?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Shaam 6 baje. Office rush.",
+   "body": "Bunty ko jaldi thi, seat bhi chahiye thi.\nWo seedha darwaze ke beech\nmein jaake khada ho gaya."
+  },
+  {
+   "panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/5666f8fc-d516-56a2-8ebc-7e793930fcaa/scratchpad/raw08/p03.png",
+   "title": "Darwaza khula. Bunty ghus gaya.",
+   "body": "Andar se log utar rahe the. Dhakka, kohni, gussa. \"Bhai, side ho!\"",
+   "mistake": true
+  },
+  {
+   "panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/5666f8fc-d516-56a2-8ebc-7e793930fcaa/scratchpad/raw08/p04.png",
+   "title": "Na koi utra, na koi chadha.",
+   "body": "Darwaze pe jam. Door band. Aadhe log platform pe reh gaye. Bunty bhi.",
+   "mistake": true
+  },
+  {
+   "panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/5666f8fc-d516-56a2-8ebc-7e793930fcaa/scratchpad/raw08/p05.png",
+   "title": "Pinky: \"Jagah kahan se aati, Bunty?\"",
+   "body": "\"Log utrenge, tabhi toh andar jagah banegi. Pehle unhe nikalne do.\"",
+   "y": 930
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Pehle utarna = jaldi chadhna.",
+   "body": "Metro ka darwaza bas kuch\nsecond khulta hai. Beech se\nlog nikle, side se tum chadho:\nkoi dhakka nahi, koi late nahi."
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Metro khud yahi kehti hai.",
+   "body": "Announcement roz bolti hai:\npehle utarne walon ko utarne do.\nAur kai log already side mein\nkhade hoke wait karte hain."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Metro door rule:",
+   "body": "Darwaze ke side mein khade ho.\nPehle utarne do.\nPhir aaram se chadho."
+  },
+  {
+   "panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/5666f8fc-d516-56a2-8ebc-7e793930fcaa/scratchpad/raw08/p09.png",
+   "title": "Agle din, agli metro.",
+   "body": "Bunty side mein. Log utre, wo aaram se chadha. Aur seat bhi mil gayi.",
+   "rule": true
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo metro ke darwaze pe deewar ban ke khada hota hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
