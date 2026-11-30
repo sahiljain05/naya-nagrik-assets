@@ -291,5 +291,13 @@
     "status": "scheduled",
     "buffer_post_id": "6b0964f8658222306c07dd4d",
     "scheduled_for": "2026-11-28T19:00:00+05:30"
+  },
+  {
+    "id": "R3",
+    "pillar": "rights",
+    "hook": "Petrol pump par ye cheezein free hain.",
+    "status": "scheduled",
+    "buffer_post_id": "6b0d596ffccf2b3e6d48b735",
+    "scheduled_for": "2026-12-01T19:00:00+05:30"
   }
 ]
