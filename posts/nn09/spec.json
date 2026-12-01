@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn09",
+ "slug": "nn09",
+ "series": "Naya Nagrik #09",
+ "slides": [
+  {"panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/f7c587d9-f64d-5145-a168-753d8b625438/scratchpad/raw09/p01.png", "title": "Delivery bhaiya ko thank you bola?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Raat 10 baje. Baarish.", "body": "Bunty ne biryani order ki thi.\nKhana 40 minute late.\nBunty pehle se gusse mein tha."},
+  {"panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/f7c587d9-f64d-5145-a168-753d8b625438/scratchpad/raw09/p03.png", "title": "Bag chheena. Darwaza band.", "body": "Na nazar mili, na \"thank you\". Upar se app pe 1 star: \"late aaya\".", "mistake": true},
+  {"panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/f7c587d9-f64d-5145-a168-753d8b625438/scratchpad/raw09/p04.png", "title": "Neeche, bhaiya baarish mein.", "body": "Bheege kapde, agla order pending. Aur phone pe Bunty ka 1 star.", "mistake": true},
+  {"panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/f7c587d9-f64d-5145-a168-753d8b625438/scratchpad/raw09/p05.png", "title": "Pinky: \"Timeline dekh, Bunty.\"", "body": "\"Khana restaurant mein atka tha. Bhaiya toh baarish mein bhi jaldi aaye.\"", "y": 930},
+  {"type": "text", "kind": "fact", "title": "Thank you free hai.", "body": "Delivery partner din bhar\ndhoop, baarish, traffic jhelte hain.\nEk \"thank you\" mein zero rupaye\nlagte hain. Unka din badal jaata hai."},
+  {"type": "text", "kind": "mirror", "title": "Bahut log pehle se karte hain.", "body": "Garmi mein darwaze pe\npaani ki bottle de dete hain.\nRating dene se pehle dekhte hain:\nder kiski thi?"},
+  {"type": "text", "kind": "rule", "title": "Delivery rule:", "body": "Aankh milao, thank you bolo.\nDer restaurant ki ho,\ntoh rider ko 1 star mat do."},
+  {"panel": "/tmp/claude-0/-home-claude-naya-nagrik-assets/f7c587d9-f64d-5145-a168-753d8b625438/scratchpad/raw09/p09.png", "title": "Agle din, Bunty ne darwaza khola.", "body": "\"Thank you bhaiya! Paani loge?\" Aur rating: poore 5 star.", "rule": true},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo delivery wale ko bina dekhe darwaza band kar deta hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
