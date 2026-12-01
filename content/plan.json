@@ -83,9 +83,10 @@
     "pillar": "Tameez",
     "hook": "Delivery bhaiya ko thank you bola?",
     "habit": "Har kaam karne wale ko respect",
-    "status": "todo",
-    "buffer_post_id": null,
-    "instagram_url": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0eaad43e0f4d90993e5ff1",
+    "instagram_url": null,
+    "scheduled_for": "2026-12-02T19:00:00+05:30"
   },
   {
     "n": 10,
