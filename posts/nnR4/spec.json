@@ -1,0 +1,21 @@
+{
+"out": "posts/nnR4",
+"slug": "nnR4",
+"series": "Naya Nagrik · Rights #4",
+"slides": [
+{"panel": "posts/nnR4/raw/p01.png", "title": "Cold drink par 'cooling charge'? Galat hai.", "body": "", "y": 850},
+{"panel": "posts/nnR4/raw/p02.png", "title": "Garmi. Gala sookha.", "body": "Bunty aur Pinky ek dukaan par thandi cold drink lene ruke."},
+{"panel": "posts/nnR4/raw/p03.png", "title": "\"Thandi chahiye? 5 rupaye extra.\"", "body": "Bottle par MRP ₹40. Maange ₹45. Bunty chup-chaap wallet nikalne laga.", "mistake": true, "y": 880},
+{"panel": "posts/nnR4/raw/p04.png", "title": "Pinky: \"Ruko. MRP padho.\"", "body": "\"Bottle par jo MRP likha hai, wahi maximum hai. Thanda karne ka extra nahi.\""},
+{"type": "text", "kind": "fact", "label": "KAANOON KYA KEHTA HAI", "title": "MRP se upar bechna mana.",
+ "body": "Legal Metrology (Packaged\nCommodities) Rules 2011,\nRule 18(2): koi bhi pre-packaged\ncheez MRP se zyada mein\nnahi bechi ja sakti.",
+ "small": "Chhoti chhoot sirf Rule 18(3): packing ke baad tax badle toh.\nYe general jaankari hai, legal advice nahi."},
+{"type": "text", "kind": "plain", "label": "TOH KYA KARO?", "title": "MRP se zyada maange toh:",
+ "body": "1. Politely bolo: \"MRP se zyada nahi.\"\n2. Bottle ke MRP aur bill ki photo lo.\n3. Complaint: state ka Legal Metrology department, ya National Consumer Helpline 1915."},
+{"type": "text", "kind": "mirror", "label": "CHHOTA SA TIP", "title": "Paise dene se pehle label padho.",
+ "body": "Thandi ho ya garam,\npre-packed cheez par\nMRP hi aakhri daam hai."},
+{"type": "text", "kind": "rule", "title": "Pre-packed cheez: MRP se ek rupaya zyada nahi.", "body": "Zyada maange?\nLegal Metrology ya 1915."},
+{"panel": "posts/nnR4/raw/p09.png", "title": "Bunty ne shaanti se bola:", "body": "\"Bhaiya, MRP ₹40 hai.\" ₹40 diye. Cold drink utni hi thandi.", "rule": true},
+{"type": "cta", "lines": ["Save karo.", "Us dost ko bhejo jo cold drink par 'cooling charge' de deta hai.", "Rights jo aapko pata nahi. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+]
+}
