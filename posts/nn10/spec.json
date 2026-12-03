@@ -1,0 +1,74 @@
+{
+ "out": "posts/nn10",
+ "slug": "nn10",
+ "series": "Naya Nagrik #10",
+ "slides": [
+  {
+   "panel": "raw/p01.png",
+   "title": "Horn bajane se signal green hota hai?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Shaam 6 baje. Red light.",
+   "body": "Bunty office se late tha.\nSignal khulne mein 40 second baaki.\nAur Bunty ka angutha\nseedha horn pe."
+  },
+  {
+   "panel": "raw/p03.png",
+   "title": "Peeeee. Peeeee. Peeeee.",
+   "body": "Signal laal hai, aage koi hil bhi nahi sakta. Phir bhi Bunty horn daba raha hai.",
+   "mistake": true
+  },
+  {
+   "panel": "raw/p04.png",
+   "title": "Zebra crossing pe dada ji chaunk gaye.",
+   "body": "Auto mein ek baby rone laga. Aur signal? Ab bhi laal.",
+   "mistake": true
+  },
+  {
+   "panel": "raw/p05.png",
+   "title": "Pinky: \"Timer dekh, Bunty.\"",
+   "body": "\"Signal timer se chalta hai, tere horn se nahi. Horn se bas sabka sar dukhta hai.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Shor bhi pollution hai.",
+   "body": "Traffic ka lagaataar shor\nstress badhata hai,\nneend bigaadta hai.\nAur red light pe horn se\nkisi ka ek second nahi bachta.",
+   "small": "Source: WHO Environmental Noise Guidelines (2018)"
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Bharat mein try ho chuka hai.",
+   "body": "Mumbai Police ka \"Punishing Signal\":\nsignal pe zyada horn bajao,\ntoh red light ka timer\nwapas shuru. Message clear tha."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Horn rule:",
+   "body": "Horn sirf khatre ke liye.\nRed light pe angutha aaram se.\nJaldi hai? 5 minute pehle niklo."
+  },
+  {
+   "panel": "raw/p09.png",
+   "title": "Agle din, Bunty ka angutha aaram pe.",
+   "body": "Helmet on, horn off. Dada ji ko haath se ishaara: \"Aap pehle.\"",
+   "rule": true
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo red light pe bhi horn bajata hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
