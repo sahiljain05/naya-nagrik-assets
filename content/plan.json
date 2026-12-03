@@ -93,9 +93,10 @@
     "pillar": "Road",
     "hook": "Horn bajane se signal green hota hai?",
     "habit": "Horn sirf khatre ke liye",
-    "status": "todo",
-    "buffer_post_id": null,
-    "instagram_url": null
+    "status": "scheduled",
+    "buffer_post_id": "6b114ddf0a5253c3b97c1f3a",
+    "instagram_url": null,
+    "scheduled_for": "2026-12-04T19:00:00+05:30"
   },
   {
     "n": 11,
