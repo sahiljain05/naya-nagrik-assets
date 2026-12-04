@@ -309,5 +309,13 @@
     "status": "scheduled",
     "buffer_post_id": "6b0ffcc1ea64aeeb7a23d9d9",
     "scheduled_for": "2026-12-03T19:00:00+05:30"
+  },
+  {
+    "id": "R5",
+    "pillar": "rights",
+    "hook": "Accident dekha aur aage badh gaye?",
+    "status": "scheduled",
+    "buffer_post_id": "6b129f6e12ffb28ae13ffe3e",
+    "scheduled_for": "2026-12-05T19:00:00+05:30"
   }
 ]
