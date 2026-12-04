@@ -1,0 +1,21 @@
+{
+"out": "posts/nnR5",
+"slug": "nnR5",
+"series": "Naya Nagrik · Rights #5",
+"slides": [
+{"panel": "posts/nnR5/raw/p01.png", "title": "Accident dekha aur aage badh gaye?", "body": "", "y": 850},
+{"panel": "posts/nnR5/raw/p02.png", "title": "Shaam ko road par.", "body": "Ek uncle bike se gire. Sab video bana rahe the, madad koi nahi kar raha tha."},
+{"panel": "posts/nnR5/raw/p03.png", "title": "\"Police case mein phas jaunga.\"", "body": "Bunty ne helmet pehna aur nikalne laga. \"Mera kya lena-dena?\"", "mistake": true, "y": 880},
+{"panel": "posts/nnR5/raw/p04.png", "title": "Pinky: \"Ruko. Darr galat hai.\"", "body": "\"Madad karne waale ko kaanoon khud bachata hai. Pehle 112 lagao.\""},
+{"type": "text", "kind": "fact", "label": "KAANOON KYA KEHTA HAI", "title": "Good Samaritan ko protection.",
+ "body": "Motor Vehicles Act, Section 134A\n(2019 mein joda gaya) + 2020 rules:\nmadad karne waale par civil ya\ncriminal action nahi hoga.",
+ "small": "Source: Motor Vehicles Act 1988, Sec 134A; Good Samaritan rules 2020.\nYe general jaankari hai, legal advice nahi."},
+{"type": "text", "kind": "plain", "label": "TOH KYA KARO?", "title": "Accident dikhe toh:",
+ "body": "1. Ruko, khud ko safe rakho.\n2. 112 par call karo.\n3. Injured ko hospital pahunchane mein madad karo."},
+{"type": "text", "kind": "mirror", "label": "CHHOTA SA TIP", "title": "Naam batana zaroori nahi.",
+ "body": "Police aapko apna naam\nya pehchaan batane ke liye\nforce nahi kar sakti."},
+{"type": "text", "kind": "rule", "title": "Video baad mein. Pehle 112.", "body": "Madad karne waale ke saath\nkaanoon khada hai."},
+{"panel": "posts/nnR5/raw/p05.png", "title": "Bunty ruka. 112 lagaya.", "body": "112 se uncle ki baat karwayi, paani diya. Ambulance aane tak saath raha.", "rule": true},
+{"type": "cta", "lines": ["Save karo.", "Us dost ko bhejo jo accident dekh kar 'police case' ke darr se nikal jaata hai.", "Rights jo aapko pata nahi. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+]
+}
