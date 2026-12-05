@@ -1,0 +1,75 @@
+{
+ "out": "posts/nn11",
+ "slug": "nn11",
+ "series": "Naya Nagrik #11",
+ "slides": [
+  {
+   "panel": "posts/nn11/raw/p01.png",
+   "title": "Japan ke fans stadium kyun saaf karte hain?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Sunday. Stadium. Match day.",
+   "body": "Bunty ke haath mein chips,\ncola aur popcorn.\nMood ekdum set.\nAur packet? Seedha zameen pe."
+  },
+  {
+   "panel": "posts/nn11/raw/p03.png",
+   "title": "\"Safai wale hain na.\"",
+   "body": "Match khatam. Bunty ne bottle aur packet seat ke neeche khiska diye, aur nikal liya.",
+   "mistake": true
+  },
+  {
+   "panel": "posts/nn11/raw/p04.png",
+   "title": "Raat 1 baje, stadium mein ek hi insaan.",
+   "body": "Hazaaron logon ka kachra. Ek jhaadu. Ghar jaane mein ab bhi ghante baaki.",
+   "mistake": true
+  },
+  {
+   "panel": "posts/nn11/raw/p05.png",
+   "title": "Pinky: \"Ye dekh, Bunty.\"",
+   "body": "\"Japan ke fans match ke baad apna kachra khud uthate hain. Haare tab bhi.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Japan ka secret? Aadat.",
+   "body": "World Cup 2022 mein Japan ke fans\nmatch ke baad stands saaf karke gaye.\nWahan bachche school mein\nkhud class saaf karte hain.",
+   "small": "Source: FIFA World Cup 2022 news reports"
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Bharat mein bhi ho chuka hai.",
+   "body": "Mumbai ka Versova beach:\nAfroz Shah aur hazaaron volunteers\nne 2015 se har weekend\nkachra uthaya. Beach phir saaf hua.",
+   "small": "Source: UNEP Champions of the Earth 2016"
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Stadium rule:",
+   "body": "Jo kachra tumhara, safai tumhari.\nEk thaila saath lao.\nSeat jaisi mili, waisi chhodo."
+  },
+  {
+   "panel": "posts/nn11/raw/p09.png",
+   "title": "Agle match mein, Bunty ke haath mein thaila.",
+   "body": "Apni row saaf. Bagal wale bachche ne bhi bottle daal di.",
+   "rule": true
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo stadium mein seat ke neeche packet chhod aata hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
