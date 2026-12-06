@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn12",
+ "slug": "nn12",
+ "series": "Naya Nagrik #12",
+ "slides": [
+  {"panel": "posts/nn12/raw/p01.png", "title": "Ek complaint ne pura road bana diya", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Bunty ki gali ka gaddha.", "body": "3 mahine purana.\nRoz wahi jhatka, roz wahi gaali.\nComplaint? \"Bhai, kuch nahi hota.\""},
+  {"panel": "posts/nn12/raw/p03.png", "title": "\"System hi aisa hai.\"", "body": "Bunty ne gaddhe pe 20 minute rant kiya. Report? Zero.", "mistake": true},
+  {"panel": "posts/nn12/raw/p04.png", "title": "Baarish mein gaddha dikhta nahi.", "body": "Agla jhatka kisi aur ko lagega. Shayad kisi ke dadaji ko.", "mistake": true},
+  {"panel": "posts/nn12/raw/p05.png", "title": "Pinky: \"Rona band, report karo.\"", "body": "Photo, exact location, nagar nigam ka app. 2 minute ka kaam.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Gaddhe mazaak nahi hain.", "body": "2013 se 2017 ke beech India mein\npotholes ki wajah se\n14,926 log jaan gawa chuke.\nSupreme Court ne 2018 mein\nise gambhir chinta bataya.", "small": "Source: Supreme Court of India, Dec 2018 (road safety committee data)"},
+  {"type": "text", "kind": "mirror", "title": "Mumbai ke Dadarao Bilhore.", "body": "2015 mein ek gaddhe ne unke bete\nki jaan le li. Tab se unhone\nkhud sainkdon gaddhe bhare,\ntaaki kisi aur ke saath na ho.", "small": "Source: national news reports, 2018"},
+  {"type": "text", "kind": "rule", "title": "Gaddha dikha? Report karo.", "body": "Photo + exact location.\nNagar nigam ka app, website ya helpline.\nComplaint number save karo.\nNa ho toh follow up karo."},
+  {"panel": "posts/nn12/raw/p09.png", "title": "10 din baad, gaddha bhar gaya.", "body": "Ab Bunty khud report karta hai. Agla number: gali ki band streetlight.", "rule": true},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo har gaddhe pe gaali deta hai, complaint nahi.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
