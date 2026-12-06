@@ -1,0 +1,11 @@
+{"series_hi":"कृष्ण से पूछो","series_en":"Ask Krishna","handle":"@krishna.speaks.truth","slides":[
+ {"type":"cover","tag":"ASK KRISHNA #1 · GITA 2.63","hi":"“गुस्सा आता है, फिर पछतावा — क्यों?”","en":"“I get angry, then I regret it. Why?”"},
+ {"type":"text","label_hi":"आपका सवाल","label_en":"Your Question","hi":"गुस्से में कहे शब्द बाद में सबसे ज़्यादा चुभते हैं। गीता बताती है क्यों: गुस्सा पहले सोच धुंधली करता है, फिर याद, फिर समझ।","en":"Words said in anger hurt the most later. The Gita explains why: anger clouds your thinking first, then your memory, then your judgement."},
+ {"type":"verse","ref":"2.63","sanskrit":"क्रोधाद्भवति सम्मोहः सम्मोहात्स्मृतिविभ्रमः ।\nस्मृतिभ्रंशाद्बुद्धिनाशो बुद्धिनाशात्प्रणश्यति ॥","translit":"krodhād bhavati sammohaḥ sammohāt smṛti-vibhramaḥ\nsmṛti-bhraṁśād buddhi-nāśo buddhi-nāśāt praṇaśyati"},
+ {"type":"meaning","ref":"2.63","hi":"गुस्से से मन में भ्रम पैदा होता है। भ्रम में हम भूल जाते हैं कि सही क्या है। यह याद खोते ही समझ काम करना बंद कर देती है — और समझ खोकर इंसान खुद को ही गिरा देता है।","en":"Anger breeds confusion. In confusion we forget what we know is right. Once that memory slips, judgement stops working — and without judgement, a person brings about their own fall."},
+ {"type":"points","label_hi":"कृष्ण का जवाब","label_en":"Krishna's Answer","items":[
+  {"hi":"बोलने से पहले रुकें — सोच को लौटने दें","en":"Pause before you speak — let your thinking return"},
+  {"hi":"खुद से पूछें: मुझे रिश्ता चाहिए या जीत?","en":"Ask yourself: do I want the bond, or the win?"},
+  {"hi":"जड़ पहचानें — गुस्सा अक्सर अधूरी इच्छा से आता है (2.62)","en":"Find the root: anger often comes from an unmet want (2.62)"}]},
+ {"type":"lesson","hi":"गुस्सा आना इंसानी है। पर उसके बाद का हर कदम आपका चुनाव है — बीच में रुक गए, तो गिरने से बच गए।","en":"Feeling anger is human. Every step after it is your choice — pause in between, and you won't fall."},
+ {"type":"cta","send_hi":"इसे उसे भेजें जो गुस्से के बाद हमेशा पछताता है","send_en":"Send this to someone who always regrets their anger","next_hi":"💬 आपको सबसे ज़्यादा गुस्सा कब आता है? अपना सवाल कमेंट करें — अगले रविवार गीता से जवाब"}]}
