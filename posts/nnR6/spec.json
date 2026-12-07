@@ -1,0 +1,21 @@
+{
+"out": "posts/nnR6",
+"slug": "nnR6",
+"series": "Naya Nagrik · Rights #6",
+"slides": [
+{"panel": "posts/nnR6/raw/p01.png", "title": "Kya police raat ko mahila ko arrest kar sakti hai?", "body": "", "y": 830},
+{"panel": "posts/nnR6/raw/p02.png", "title": "Raat 9:30 baje.", "body": "Police Bunty ki didi ko \"thane chalna padega\" bol kar le jaane aayi. Saath mein koi woman officer nahi."},
+{"panel": "posts/nnR6/raw/p03.png", "title": "\"Didi, chup chaap chali jao.\"", "body": "Bunty ghabra gaya. \"Police se sawaal mat karo, baat badh jaayegi.\"", "mistake": true},
+{"panel": "posts/nnR6/raw/p04.png", "title": "Pinky: \"Ruko. Politely poochna haq hai.\"", "body": "\"Raat mein mahila ki giraftari ke liye kaanoon mein alag rule hai.\""},
+{"type": "text", "kind": "fact", "label": "KAANOON KYA KEHTA HAI", "title": "BNSS Section 43(5)",
+ "body": "As a rule, suraj dhalne ke baad\naur ugne se pehle kisi mahila ko\narrest nahi kiya jaata.\nExceptional case mein woman officer\nko magistrate ki pehle se\nlikhit permission chahiye.",
+ "small": "Source: Bharatiya Nagarik Suraksha Sanhita 2023, Sec 43(5).\nYe general jaankari hai, legal advice nahi."},
+{"type": "text", "kind": "plain", "label": "TOH KYA KARO?", "title": "Shaant raho, aur:",
+ "body": "1. Officer ka naam, badge no.\naur time note karo.\n2. Politely likhit permission\nke baare mein poocho.\n3. Turant lawyer ko call karo."},
+{"type": "text", "kind": "mirror", "label": "CHHOTA SA TIP", "title": "Sab likh lo.",
+ "body": "Courts ne is rule ko 'directory'\nmaana hai: tootne par arrest\nkhud-ba-khud void nahi hota.\nPar police ko wajah batani padti hai."},
+{"type": "text", "kind": "rule", "title": "Darro mat. Poocho, note karo, lawyer bulao.", "body": "Shaant sawaal poochna\naapka haq hai."},
+{"panel": "posts/nnR6/raw/p05.png", "title": "Bunty ne darr chhoda.", "body": "Politely poocha, officer ka naam aur badge note kiya. Pinky ne lawyer ko call lagaya.", "rule": true},
+{"type": "cta", "lines": ["Save karo.", "Us dost ko bhejo jo sochta hai police se sawaal poochna galat hai.", "Rights jo aapko pata nahi. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+]
+}
