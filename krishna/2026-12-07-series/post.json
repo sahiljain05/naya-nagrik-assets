@@ -1,0 +1,11 @@
+{"series_hi":"कार्यक्षेत्र में गीता","series_en":"Gita for Work","handle":"@krishna.speaks.truth","slides":[
+ {"type":"cover","tag":"GITA FOR WORK #2 · GITA 2.38","hi":"हारने का डर ही आपको हरा रहा है?","en":"Is the fear of failing what's beating you?"},
+ {"type":"text","label_hi":"समस्या","label_en":"The Problem","hi":"ज़्यादातर लोग असफलता से नहीं, उसके डर से रुकते हैं — प्रेज़ेंटेशन टाल देते हैं, बड़ा काम माँगते ही नहीं। युद्ध से पहले कृष्ण ने अर्जुन से कहा: जीत-हार को बराबर मानो, फिर उतरो।","en":"Most people aren't stopped by failure but by the fear of it — they dodge the pitch, never ask for the bigger role. Before the battle, Krishna told Arjuna: hold win and loss as equal, then step in."},
+ {"type":"verse","ref":"2.38","sanskrit":"सुखदुःखे समे कृत्वा लाभालाभौ जयाजयौ ।\nततो युद्धाय युज्यस्व नैवं पापमवाप्स्यसि ॥","translit":"sukha-duḥkhe same kṛtvā lābhālābhau jayājayau\ntato yuddhāya yujyasva naivaṃ pāpam avāpsyasi"},
+ {"type":"meaning","ref":"2.38","hi":"सुख-दुख, फ़ायदा-नुकसान, जीत-हार — इन्हें एक जैसा मानकर अपने कर्तव्य में पूरी तरह लग जाओ। इस भाव से काम करोगे, तो कोई दोष तुम्हें नहीं छुएगा।","en":"Treat pleasure and pain, gain and loss, victory and defeat as the same — then give yourself fully to the task at hand. Work in this spirit, and no wrong will touch you."},
+ {"type":"points","label_hi":"ऑफिस में कैसे अपनाएं","label_en":"At Work","items":[
+  {"hi":"नतीजे की जगह तैयारी पर ध्यान दें","en":"Focus on preparation, not the outcome"},
+  {"hi":"हर 'ना' को सीख मानें, फ़ैसला नहीं","en":"Treat every 'no' as feedback, not a verdict"},
+  {"hi":"पहला कदम छोटा रखें — पर आज ही उठाएं","en":"Keep the first step small — but take it today"}]},
+ {"type":"lesson","hi":"जीत-हार आपके हाथ में नहीं, पूरी कोशिश है। जो नतीजे से नहीं डरता, वही खुलकर काम कर पाता है।","en":"Winning or losing isn't in your hands; full effort is. Only someone unafraid of the result can work freely."},
+ {"type":"cta","send_hi":"इसे उस दोस्त को भेजें जो डर से हर नया मौका छोड़ देता है","send_en":"Send this to a friend who lets fear make them skip every new chance","next_hi":"💬 डर की वजह से आपने कौन-सा मौका छोड़ा?"}]}
