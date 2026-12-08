@@ -123,9 +123,10 @@
   "pillar": "Queue",
   "hook": "Escalator pe dono taraf khade log",
   "habit": "Khade ho toh left, chalo toh right",
-  "status": "todo",
-  "buffer_post_id": null,
-  "instagram_url": null
+  "status": "scheduled",
+  "buffer_post_id": "6b17e5338962363c2503a5f1",
+  "instagram_url": null,
+  "scheduled_for": "2026-12-09T19:00:00+05:30"
  },
  {
   "n": 14,
