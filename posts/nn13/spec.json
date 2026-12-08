@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn13",
+ "slug": "nn13",
+ "series": "Naya Nagrik #13",
+ "slides": [
+  {"panel": "posts/nn13/raw/p01.png", "title": "Escalator pe dono taraf khade log", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Metro, shaam 6 baje.", "body": "Bunty aur Pinky escalator pe.\nDono side by side, gappein chalu.\nPeeche kaun khada hai? Unhe kya pata."},
+  {"panel": "posts/nn13/raw/p03.png", "title": "\"Bas 30 second ki toh baat hai.\"", "body": "Bunty phone mein, bag side mein. Poora step block.", "mistake": true},
+  {"panel": "posts/nn13/raw/p04.png", "title": "Peeche wale uncle ki train chhoot gayi.", "body": "Bunty ke 30 second, uncle ka agli train tak ka wait.", "mistake": true},
+  {"panel": "posts/nn13/raw/p05.png", "title": "Pinky: \"Left mein aa, right khaali chhod.\"", "body": "Khade rehna hai? Left. Jaldi hai? Right se nikal jao.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Escalator ke 3 safety rules.", "body": "Handrail pakad ke raho.\nPeeli line ke andar khade raho.\nUpar ya neeche pahunch ke\nturant aage badho, wahin mat ruko.", "small": "Source: standard escalator safety signage at metro stations and malls"},
+  {"type": "text", "kind": "mirror", "title": "Ye pehle se ho raha hai.", "body": "Rush hour mein kai metro stations pe\nlog khud left mein khade hote hain,\nright side khaali rehti hai.\nKoi board nahi, bas samajh."},
+  {"type": "text", "kind": "rule", "title": "Khade ho toh left, chalo toh right.", "body": "Bag aage ya haath mein.\nDost ke saath? Ek ke peeche ek.\nJaldi wale ko rasta do."},
+  {"panel": "posts/nn13/raw/p09.png", "title": "Ab Bunty left mein khada hota hai.", "body": "Pinky ke peeche. Gappein phir bhi chalu, rasta bhi khula.", "rule": true},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo escalator pe poora step gher ke khada hota hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
