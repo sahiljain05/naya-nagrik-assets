@@ -1,0 +1,43 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "tag": "📜 महाभारत · उद्योग पर्व",
+ "slides": [
+  {
+   "crop": "full",
+   "hi": "एक दावत से पांडवों की सेना कैसे घटी?",
+   "en": "How did one feast cost the Pandavas an army?"
+  },
+  {
+   "crop": "mid",
+   "label": "कहानी",
+   "hi": "पांडवों के मामा शल्य पूरी एक अक्षौहिणी सेना लेकर पांडवों के लिए लड़ने निकले। रास्ते में हर पड़ाव पर शाही दावत मिली।",
+   "en": "Shalya, the Pandavas' own uncle, marched with a full army to fight for them. At every halt, a royal feast awaited."
+  },
+  {
+   "crop": "left",
+   "label": "मोड़",
+   "hi": "खुश होकर शल्य ने मेज़बान से वर माँगने को कहा। सामने आया दुर्योधन — “मेरी सेना का नेतृत्व कीजिए।” शल्य वचन से बँध गए।",
+   "en": "Pleased, Shalya offered his host a boon. Out stepped Duryodhana: “Lead my army.” Shalya was bound by his word."
+  },
+  {
+   "crop": "right",
+   "label": "अंत",
+   "hi": "कौरव 11 अक्षौहिणी, पांडव सिर्फ़ 7 — पर शल्य ने युधिष्ठिर से वादा किया: कर्ण का सारथी बनकर उसका हौसला तोड़ूँगा। जीत पांडवों की हुई।",
+   "en": "11 armies vs 7. Yet Shalya promised Yudhishthira he'd shake Karna's confidence as his charioteer. The Pandavas won."
+  }
+ ],
+ "source": {
+  "icon": "📜",
+  "kind_hi": "मूल महाभारत में है ✓",
+  "where": "उद्योग पर्व 8 · 156 (Ganguli)",
+  "hi": "शल्य ने पांडवों से धोखा नहीं किया — वे खुद दुर्योधन की चाल में फँसे। सेनाओं की गिनती (11 बनाम 7) उद्योग पर्व 156 में दर्ज है।",
+  "en": "Shalya didn't betray the Pandavas; Duryodhana outwitted him. The 11 vs 7 count is recorded in Udyoga Parva 156."
+ },
+ "lesson": {
+  "hi": "मीठी मेहमाननवाज़ी के पीछे छिपी माँग पहचानें — और जल्दबाज़ी में वचन न दें।",
+  "en": "See the ask hidden behind lavish favours — and never give your word in a hurry."
+ },
+ "send_hi": "इसे उस दोस्त को भेजें जो हर मीठी बात पर ‘हाँ’ कह देता है",
+ "send_en": "Send this to the friend who says yes to every sweet favour",
+ "next_hi": "रोज़ दोपहर 2 बजे · एक नई कथा"
+}
