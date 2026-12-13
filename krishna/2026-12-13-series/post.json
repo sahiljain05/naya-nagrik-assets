@@ -1,0 +1,11 @@
+{"series_hi":"कृष्ण से पूछो","series_en":"Ask Krishna","handle":"@krishna.speaks.truth","slides":[
+ {"type":"cover","tag":"ASK KRISHNA #2 · GITA 6.35","hi":"“काम सामने है, पर मन नहीं लगता — क्यों?”","en":"“The work is right there. Why can't I focus?”"},
+ {"type":"text","label_hi":"आपका सवाल","label_en":"Your Question","hi":"अर्जुन जैसे योद्धा ने भी कृष्ण से यही कहा: मन हवा जैसा है, इसे पकड़ना नामुमकिन है। कृष्ण ने बहस नहीं की — माना कि मन सच में चंचल है।","en":"Even a warrior like Arjuna told Krishna: the mind is like the wind, impossible to hold. Krishna didn't argue. He agreed the mind really is restless."},
+ {"type":"verse","ref":"6.35","sanskrit":"असंशयं महाबाहो मनो दुर्निग्रहं चलम् ।\nअभ्यासेन तु कौन्तेय वैराग्येण च गृह्यते ॥","translit":"asaṃśayaṃ mahābāho mano durnigrahaṃ calam\nabhyāsena tu kaunteya vairāgyeṇa ca gṛhyate"},
+ {"type":"meaning","ref":"6.35","hi":"कृष्ण कहते हैं: इसमें कोई शक नहीं कि मन चंचल है और इसे थामना कठिन है। पर रोज़ के अभ्यास से, और भटकाने वाली चीज़ों से दूरी बनाकर, यह वश में आ जाता है।","en":"Krishna says: no doubt, the mind is restless and hard to hold. But through daily practice, and by stepping back from what pulls it away, it can be brought under control."},
+ {"type":"points","label_hi":"कृष्ण का जवाब","label_en":"Krishna's Answer","items":[
+  {"hi":"छोटा शुरू करें — बस 10 मिनट, बिना रुके","en":"Start small: just 10 minutes, no breaks"},
+  {"hi":"रोज़ एक ही समय, एक ही जगह — यही अभ्यास है","en":"Same time, same place, every day: that is practice"},
+  {"hi":"फ़ोन दूसरे कमरे में — यही वैराग्य की शुरुआत है","en":"Phone in another room: that is where detachment begins"}]},
+ {"type":"lesson","hi":"मन का भटकना कमज़ोरी नहीं, उसका स्वभाव है। हर बार उसे प्यार से वापस लाना ही अभ्यास है।","en":"A wandering mind isn't weakness; it's its nature. Gently bringing it back, every single time, is the practice."},
+ {"type":"cta","send_hi":"इसे उसे भेजें जो पढ़ने बैठता है पर मन नहीं लगता","send_en":"Send this to someone who sits down to study but can't focus","next_hi":"💬 आपका मन सबसे ज़्यादा कहाँ भटकता है? अपना सवाल कमेंट करें — अगले रविवार गीता से जवाब"}]}
