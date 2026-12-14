@@ -1,0 +1,74 @@
+{
+ "out": "posts/nn14",
+ "slug": "nn14",
+ "series": "Naya Nagrik #14",
+ "slides": [
+  {
+   "panel": "posts/nn14/raw/p01.png",
+   "title": "Comment section bhi desh ki image hai",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Sunday raat, Bunty ka scroll.",
+   "body": "Ek videshi vlogger Mumbai ghoom raha hai. Gateway of India ke saamne bolta hai: \"Wow, Delhi Gate!\""
+  },
+  {
+   "panel": "posts/nn14/raw/p03.png",
+   "title": "Bunty: \"Pehle padh ke aa, jahil.\"",
+   "body": "Laughing emoji, post. Do minute ka mazaa.",
+   "mistake": true
+  },
+  {
+   "panel": "posts/nn14/raw/p04.png",
+   "title": "2,000 logon ne wahi likha.",
+   "body": "Agli video: \"Indian comments bahut toxic the.\" Lakhon viewers ne India ko comments se dekha.",
+   "mistake": true
+  },
+  {
+   "panel": "posts/nn14/raw/p05.png",
+   "title": "Pinky ne bhi comment kiya tha.",
+   "body": "\"Small correction: ye Gateway of India hai, Mumbai mein. Welcome!\" Vlogger ne wahi pin kiya.",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Troll karna 'mazaak' nahi hai.",
+   "body": "Instagram aur YouTube dono ki guidelines bullying aur harassment allow nahi karti. Report hone par comment hat sakta hai, account pe action bhi.",
+   "small": "Source: Instagram Community Guidelines, YouTube policies"
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Ye pehle se ho raha hai.",
+   "body": "Kai Indian creators apne comments mein 'tark do, gaali nahi' rule pin karte hain. Wahan behas bhi hoti hai, aur izzat bhi bachti hai."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Troll mat karo, tark do.",
+   "body": "Galti dikhi? Sahi baat batao.\nAsehmat ho? Wajah likho.\nGussa aaya? 10 second ruko, phir post."
+  },
+  {
+   "panel": "posts/nn14/raw/p09.png",
+   "title": "Ab Bunty comment se pehle sochta hai.",
+   "body": "Gaali delete. Likha: \"Bro, ye Mumbai hai! Vada pav zaroor try karna.\"",
+   "rule": true
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo har video pe roast comment likhta hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
