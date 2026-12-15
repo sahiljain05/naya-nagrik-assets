@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn15",
+ "slug": "nn15",
+ "series": "Naya Nagrik #15",
+ "slides": [
+  {"panel": "posts/nn15/raw/p01.png", "title": "Zebra crossing kiske liye hai?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Subah 9:10. Bunty late hai.", "body": "Signal red. Uski scooty aadhi zebra crossing pe khadi hai. \"Bas thoda aage hoon, kya farak padta hai?\""},
+  {"panel": "posts/nn15/raw/p03.png", "title": "Crossing pe scooty, haath mein phone.", "body": "Ek dadi apne pote ke saath crossing pe aayi. Raasta band.", "mistake": true},
+  {"panel": "posts/nn15/raw/p04.png", "title": "Ghoom ke jaana pada. Gaadiyon ke beech.", "body": "Ek car ne aakhri second pe brake maara. Dono bach gaye. Is baar.", "mistake": true},
+  {"panel": "posts/nn15/raw/p05.png", "title": "Pinky ne dono ko footpath tak pahunchaya.", "body": "Phir Bunty se: \"Crossing unki thi. Tumhari jagah stop line ke peeche thi.\"", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Zebra crossing = pedestrian ka haq.", "body": "Traffic rules ke hisaab se crossing pe chal rahe logon ko raasta dena driver ki zimmedari hai. Red pe gaadi stop line ke peeche roko, crossing pe nahi.", "small": "Source: Motor Vehicles (Driving) Regulations, 2017"},
+  {"type": "text", "kind": "mirror", "title": "Ye pehle se ho raha hai.", "body": "Kai shehron mein school ke road-safety volunteers bachchon ko crossing karwate hain. Aur bahut se drivers roz ruk ke haath se ishaara karte hain: \"aap jao\"."},
+  {"type": "text", "kind": "rule", "title": "Pedestrian ko pehla haq.", "body": "Stop line ke peeche ruko.\nCrossing pe koi hai? Ruk jao.\nHorn nahi, haath se ishaara: \"aap jao\"."},
+  {"panel": "posts/nn15/raw/p09.png", "title": "Ab Bunty stop line ke peeche rukta hai.", "body": "Dadi ne muskura ke thank you bola. Do second ka intezaar, kisi ki poori safety.", "rule": true},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo signal pe zebra crossing ke upar gaadi rokta hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
