@@ -1,0 +1,75 @@
+{
+ "out": "posts/nn16",
+ "slug": "nn16",
+ "series": "Naya Nagrik #16",
+ "slides": [
+  {
+   "panel": "posts/nn16/raw/p01.png",
+   "title": "Ghar saaf, gali gandi. Kyun?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Sunday. Bunty ka safai mode on.",
+   "body": "Mummy ka order: \"Ghar chamakna chahiye.\"\nKamra saaf, floor saaf, darwaza saaf.\nAur kachra? Bas... bahar."
+  },
+  {
+   "panel": "posts/nn16/raw/p03.png",
+   "title": "\"Ghar se bahar, meri problem khatam.\"",
+   "body": "Jhaadu ka kachra seedha gali mein. Ek polythene balcony se neeche.",
+   "mistake": true,
+   "y": 900
+  },
+  {
+   "panel": "posts/nn16/raw/p04.png",
+   "title": "Shaam ko baarish. Naali jam.",
+   "body": "Wahi polythene naali mein phansi. Gali mein ganda paani. Ab Bunty ke sneakers bhi.",
+   "mistake": true
+  },
+  {
+   "panel": "posts/nn16/raw/p05.png",
+   "title": "\"Pehchana? Tumhara hi hai.\"",
+   "body": "Pinky: \"Ghar darwaze pe khatam nahi hota. Jo bahar phenka, wo ghoom ke wapas aaya.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Gali mein kachra? Niyam mana karta hai.",
+   "body": "Apna kachra sadak, khuli public jagah, naali ya paani mein phenkna, jalaana ya dabaana mana hai. Kachra gaadi ko do.",
+   "small": "Source: Solid Waste Management Rules, 2026, Rule 5(1)(f)"
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Ye pehle se ho raha hai.",
+   "body": "Kai colonies mein padosi aur RWA milke gali saaf rakhte hain. Darwaze ke bahar gamle, dustbin, aur subah kachra gaadi ka intezaar."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Gali bhi ghar ka extension hai.",
+   "body": "Jhaadu ka kachra dustpan mein, bahar nahi.\nKachra sirf gaadi ya dustbin ko.\nNaali mein kuch nahi."
+  },
+  {
+   "panel": "posts/nn16/raw/p09.png",
+   "title": "Ab Bunty ka jhaadu darwaze pe nahi rukta.",
+   "body": "Kachra bag mein, bag gaadi mein. Gali saaf, naali khuli, sneakers bhi saaf.",
+   "rule": true
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo ghar saaf karke kachra gali mein daal deta hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
