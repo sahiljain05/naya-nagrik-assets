@@ -1,0 +1,77 @@
+{
+ "out": "posts/nn17",
+ "slug": "nn17",
+ "series": "Naya Nagrik #17",
+ "slides": [
+  {
+   "panel": "posts/nn17/raw/p01.png",
+   "title": "Train mein speaker pe reel?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Raat ki train. Bunty ko neend nahi.",
+   "body": "Toh reels shuru.\nEarphones? \"Bag mein kahin honge.\"\nVolume? Full."
+  },
+  {
+   "panel": "posts/nn17/raw/p03.png",
+   "title": "\"Mera phone, meri marzi.\"",
+   "body": "Raat ke 11 baje. Ek ke baad ek reel, speaker pe. Neeche wali dadi takiya kaan pe daba rahi hain.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn17/raw/p04.png",
+   "title": "Ek baby ki neend toot gayi.",
+   "body": "Maa jaag gayi, bachcha ro raha hai. Poori coach jaag gayi. Bunty ko pata bhi nahi.",
+   "mistake": true,
+   "y": 860
+  },
+  {
+   "panel": "posts/nn17/raw/p05.png",
+   "title": "\"Ye lo. Reel tumhari hai na?\"",
+   "body": "Pinky: \"Toh sunna sabko kyun pade? Public jagah pe speaker matlab sabko bina pooche sunana.\"",
+   "y": 860
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Railways bhi yahi kehti hai.",
+   "body": "Coach mein speaker pe gaana ya zor se phone call nahi, khaaskar raat 10 baje ke baad. Shikayat par staff action le sakta hai.",
+   "small": "Source: Railway Board directive, Jan 2022. Help: RailMadad / 139"
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Ye tameez humein pehle se aati hai.",
+   "body": "Cinema hall mein phone silent.\nHospital mein awaaz dheemi.\nLibrary mein whisper.\nTrain bhi ek shared kamra hai."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Earphones = public tameez.",
+   "body": "Bus, train, metro, waiting room:\nreel, call, gaana sab earphones mein.\nRaat 10 ke baad aur dheere."
+  },
+  {
+   "panel": "posts/nn17/raw/p09.png",
+   "title": "Ab Bunty ki reels sirf Bunty sunta hai.",
+   "body": "Earphones bag ki top pocket mein. Coach shaant, baby so gaya, dadi bhi.",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo train mein speaker pe reel chalata hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
