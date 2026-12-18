@@ -1,0 +1,77 @@
+{
+ "out": "posts/nn18",
+ "slug": "nn18",
+ "series": "Naya Nagrik #18",
+ "slides": [
+  {
+   "panel": "posts/nn18/raw/p01.png",
+   "title": "Airport pe line kaise lagti hai?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Bunty ki pehli international flight.",
+   "body": "Delhi se Dubai.\nExcitement full.\nPatience zero."
+  },
+  {
+   "panel": "posts/nn18/raw/p03.png",
+   "title": "\"Group 1 boarding...\" Bunty sabse aage.",
+   "body": "Boarding pass pe likha hai Group 5. \"Seat pakki hai, phir bhi pehle ghus jaata hoon.\"",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn18/raw/p04.png",
+   "title": "Gate pe jam lag gaya.",
+   "body": "Staff ne waapas bheja, line ruk gayi. Wheelchair wale uncle aur baby wali family peeche atak gaye.",
+   "mistake": true,
+   "y": 860
+  },
+  {
+   "panel": "posts/nn18/raw/p05.png",
+   "title": "\"Group number padha?\"",
+   "body": "Pinky: \"Seat tumhari pakki hai. Plane tumhare bina nahi udega. Bas apni baari pe utho.\"",
+   "y": 860
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Group boarding kyun hoti hai?",
+   "body": "Airlines group ya zone mein boarding karwati hain taaki aisle jam na ho aur flight time pe nikle. Wheelchair aur chhote bachchon wali families ko aksar pehle bulaya jaata hai.",
+   "small": "Group/zone number aapke boarding pass pe hota hai."
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Ye aadat humein pehle se aati hai.",
+   "body": "Mumbai ke bus stop pe log line mein chadhte hain.\nTokyo station pe bhi line.\nShehar alag, aadat same."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Apna group, apni baari.",
+   "body": "Boarding pass pe group dekho.\nBulaya jaaye tab utho.\nSecurity, immigration, boarding:\nsab line ke andar."
+  },
+  {
+   "panel": "posts/nn18/raw/p09.png",
+   "title": "Group 5 bulaya, tab Bunty utha.",
+   "body": "Uncle aur baby pehle board hue. Koi dhakka nahi, flight time pe. Bunty ki pehli flight, pehli achhi aadat.",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo boarding announcement sunte hi gate pe bhaagta hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
