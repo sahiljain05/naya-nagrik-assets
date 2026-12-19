@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn19",
+ "slug": "nn19",
+ "series": "Naya Nagrik #19",
+ "slides": [
+  {"panel": "posts/nn19/raw/p01.png", "title": "Gila-sukha alag kyun?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Society mein naya rule: do dustbin.", "body": "Hara aur neela.\nBunty ka reaction:\n\"Kachra toh kachra hai, bhai.\""},
+  {"panel": "posts/nn19/raw/p03.png", "title": "Sab kuch hare dibbe mein.", "body": "Chhilke, milk pouch, chips packet, paper. \"Ek hi baar mein khatam.\"", "mistake": true, "y": 90},
+  {"panel": "posts/nn19/raw/p04.png", "title": "Agli subah gate pe...", "body": "Kachra gaadi wali didi ne haath se sab alag kiya. Jo alag na ho saka, seedha landfill gaya.", "mistake": true, "y": 90},
+  {"panel": "posts/nn19/raw/p05.png", "title": "\"Mila diya toh dono bekaar.\"", "body": "Pinky: \"Gila alag ho toh khaad banti hai. Sukha alag ho toh recycle hota hai.\"", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Ye sirf aadat nahi, rule hai.", "body": "Solid Waste Management Rules kehte hain: kachra ghar pe hi alag karo. Gila ek dibbe mein, sukha doosre mein.", "small": "Source: Solid Waste Management Rules, MoEFCC."},
+  {"type": "text", "kind": "mirror", "title": "Ye kaam humare yahan ho raha hai.", "body": "Pune mein SWaCH ke waste pickers ghar-ghar se alag kachra lete hain.\nJapan mein bhi kachra alag-alag jaata hai.\nShehar alag, aadat same."},
+  {"type": "text", "kind": "rule", "title": "Gila hare mein, sukha neele mein.", "body": "Gila: chhilke, chai patti, bacha khana.\nSukha: plastic, paper, packet.\nPacket khaali karke sukhe mein daalo."},
+  {"panel": "posts/nn19/raw/p09.png", "title": "Ab Bunty ke ghar do dibbe.", "body": "Didi ka kaam halka, society garden ko khaad. Ek second ki aadat, poore mohalle ka fayda.", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo saara kachra ek hi thaili mein daalta hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
