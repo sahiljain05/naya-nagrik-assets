@@ -193,9 +193,10 @@
     "pillar": "Road",
     "hook": "Helmet sirf challan se bachne ke liye?",
     "habit": "Helmet sar ke liye, police ke liye nahi",
-    "status": "todo",
-    "buffer_post_id": null,
-    "instagram_url": null
+    "status": "scheduled",
+    "buffer_post_id": "6b27b743544619e160015c37",
+    "instagram_url": null,
+    "scheduled_for": "2026-12-21T19:00:00+05:30"
   },
   {
     "n": 21,
