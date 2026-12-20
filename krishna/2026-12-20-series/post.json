@@ -1,0 +1,11 @@
+{"series_hi":"कृष्ण से पूछो","series_en":"Ask Krishna","handle":"@krishna.speaks.truth","slides":[
+ {"type":"cover","tag":"ASK KRISHNA #3 · GITA 2.47 · गीता जयंती","hi":"“इतनी मेहनत की, फिर फल क्यों नहीं?”","en":"“I worked so hard. Why no result?”"},
+ {"type":"text","label_hi":"आपका सवाल","label_en":"Your Question","hi":"गीता का सबसे मशहूर श्लोक इसी सवाल का जवाब है, और ज़्यादातर लोग इसे गलत समझते हैं। कृष्ण ने यह नहीं कहा कि फल मत चाहो। कहा: फल पूरी तरह आपके हाथ में नहीं।","en":"The Gita's most famous verse answers exactly this, and most people misread it. Krishna never said “don't want results.” He said results aren't fully in your hands."},
+ {"type":"verse","ref":"2.47","sanskrit":"कर्मण्येवाधिकारस्ते मा फलेषु कदाचन ।\nमा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि ॥","translit":"karmaṇy evādhikāras te mā phaleṣu kadācana\nmā karmaphala-hetur bhūr mā te saṅgo'stv akarmaṇi"},
+ {"type":"meaning","ref":"2.47","hi":"कृष्ण कहते हैं: तुम्हारा हक़ सिर्फ़ अपने कर्म पर है, उसके फल पर कभी नहीं। फल को काम की वजह मत बनाओ, और फल के डर से काम छोड़ भी मत दो।","en":"Krishna says: your right is only to your action, never to its result. Don't make the result your reason to act, and don't let fear of it make you stop."},
+ {"type":"points","label_hi":"कृष्ण का जवाब","label_en":"Krishna's Answer","items":[
+  {"hi":"जो आपके हाथ में है, उसे गिनें: मेहनत, तरीका, समय","en":"Track what you control: effort, method, time"},
+  {"hi":"नतीजा न आए तो तरीका बदलें, मेहनत नहीं","en":"No result? Change the method, not the effort"},
+  {"hi":"आज का काम पूरा करना ही आज की जीत है","en":"Finishing today's work is today's win"}]},
+ {"type":"lesson","hi":"फल देर से आ सकता है, पर ईमानदार मेहनत बेकार नहीं जाती। वह सबसे पहले आपको बदलती है।","en":"Results may come late, but honest effort is never wasted. First, it changes you."},
+ {"type":"cta","send_hi":"इसे उसे भेजें जो मेहनत करके भी हार मान रहा है","send_en":"Send this to someone who works hard but feels like giving up","next_hi":"💬 आपकी किस मेहनत का फल अभी बाकी है? अपना सवाल कमेंट करें — अगले रविवार गीता से जवाब"}]}
