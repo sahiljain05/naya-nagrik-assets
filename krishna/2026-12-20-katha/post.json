@@ -1,0 +1,43 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "tag": "📜 महाभारत · भीष्म पर्व · गीता जयंती",
+ "slides": [
+  {
+   "crop": "full",
+   "hi": "गीता दो बार सुनाई गई थी — कब?",
+   "en": "The Gita was told twice. When?"
+  },
+  {
+   "crop": "mid",
+   "label": "कहानी",
+   "hi": "कुरुक्षेत्र, युद्ध का पहला दिन। शंख बज चुके थे। अर्जुन बोले — कृष्ण, रथ दोनों सेनाओं के बीच ले चलो। सामने अपने ही गुरु और दादा खड़े थे।",
+   "en": "Day one, Kurukshetra. Arjuna asked Krishna to drive between the armies, and saw his own elders facing him."
+  },
+  {
+   "crop": "left",
+   "label": "मोड़",
+   "hi": "अर्जुन ने धनुष रख दिया। तब वहीं, रथ पर, कृष्ण ने वह संवाद कहा जिसे हम गीता कहते हैं।",
+   "en": "Arjuna set down his bow. Right there on the chariot, Krishna spoke the dialogue we call the Gita."
+  },
+  {
+   "crop": "right",
+   "label": "अंत",
+   "hi": "पर हम तक गीता संजय के मुँह से पहुँची। दस दिन बाद, भीष्म के गिरने पर, उन्होंने धृतराष्ट्र को सब शुरू से सुनाया — गीता समेत।",
+   "en": "It reached us through Sanjaya: on day ten, after Bhishma fell, he retold it all to Dhritarashtra."
+  }
+ ],
+ "source": {
+  "icon": "📜",
+  "kind_hi": "मूल महाभारत में है ✓",
+  "where": "महाभारत · भीष्म पर्व · अध्याय 13–14, 25–42 (गांगुली)",
+  "hi": "गीता अलग ग्रंथ नहीं, भीष्म पर्व का हिस्सा है। ‘गीता जयंती’ की तिथि महाभारत में नहीं — वह परंपरा से है।",
+  "en": "The Gita is part of the Bhishma Parva, not a separate book. The Gita Jayanti date isn't in the text; it comes from tradition."
+ },
+ "lesson": {
+  "hi": "सबसे गहरा ज्ञान अक्सर सबसे बड़ी उलझन के बीच मिलता है।",
+  "en": "The deepest wisdom often arrives in the middle of our biggest confusion."
+ },
+ "send_hi": "इसे उस दोस्त को भेजें जो आज दुविधा में है",
+ "send_en": "Send this to a friend standing at their own crossroads today",
+ "next_hi": "रोज़ दोपहर 2 बजे · एक नई कथा"
+}
