@@ -1,0 +1,77 @@
+{
+ "out": "posts/nn20",
+ "slug": "nn20",
+ "series": "Naya Nagrik #20",
+ "slides": [
+  {
+   "panel": "posts/nn20/raw/p01.png",
+   "title": "Helmet sirf challan se bachne ke liye?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Bunty ka funda:",
+   "body": "\"Gali ke andar kaun challan kaatega?\"\nHelmet mirror pe latka hai.\nBaal set hain. Bas chai lene jaana hai."
+  },
+  {
+   "panel": "posts/nn20/raw/p03.png",
+   "title": "\"Bas 2 minute ka kaam hai.\"",
+   "body": "Bina helmet, ek haath handle pe. Helmet handle pe jhool raha hai.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn20/raw/p04.png",
+   "title": "Ek pothole. Ek jhatka.",
+   "body": "Scooter fisla. Bunty ka sar footpath ke kinare se bas thoda door gira.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn20/raw/p05.png",
+   "title": "\"Police kabhi-kabhi milti hai.\"",
+   "body": "Pinky: \"Pothole roz milta hai. Helmet police ke liye nahi, tumhare sar ke liye hai.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Ye rule bhi hai.",
+   "body": "Two-wheeler pe chalane wale aur peeche baithne wale (4 saal se bade) dono ke liye helmet zaroori hai.\nNa pehna: Rs 1,000 fine + 3 mahine licence disqualify.",
+   "small": "Source: Motor Vehicles Act 1988, Sec 129 & 194D."
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Ye aadat ban sakti hai.",
+   "body": "Kai Indian shehron mein \"No Helmet, No Fuel\" drive chal chuki hai.\nVietnam mein helmet chabi jitna normal hai.\nShehar alag, aadat same."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "No click, no kick.",
+   "body": "Helmet pehno aur strap 'click' karo, warna jhatke mein nikal jaata hai.\nPeeche baithe dost ko bhi helmet.\nISI mark wala helmet lo."
+  },
+  {
+   "panel": "posts/nn20/raw/p09.png",
+   "title": "Ab Bunty pehle helmet pehenta hai.",
+   "body": "2 minute ka kaam ho ya 2 ghante ka. Strap click, phir scooter start.",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo helmet sirf police dekh ke pehenta hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
