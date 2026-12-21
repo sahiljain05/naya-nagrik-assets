@@ -1,0 +1,24 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "tag": "📖 भागवत पुराण · स्कंध 10",
+ "slides": [
+  {"crop": "full", "hi": "कृष्ण ने कालिय नाग को मारा क्यों नहीं?", "en": "Why didn't Krishna kill Kaliya?"},
+  {"crop": "mid", "label": "कहानी", "hi": "यमुना का एक कुंड ज़हर से उबलता था, ऊपर उड़ते पक्षी भी गिर जाते। वहाँ कालिय नाग रहता था। कृष्ण कदंब के पेड़ से सीधे उसी पानी में कूद गए।", "en": "A pool of the Yamuna boiled with poison; even birds flying over fell. Krishna leapt in from a kadamba tree."},
+  {"crop": "left", "label": "मोड़", "hi": "नाग ने उन्हें कुंडली में जकड़ लिया, किनारे पर पूरा गाँव रो पड़ा। तब कृष्ण पकड़ छुड़ाकर उसके फनों पर नाचने लगे।", "en": "Kaliya coiled around him as the village wept on the bank. Krishna slipped free and danced on his hoods."},
+  {"crop": "right", "label": "अंत", "hi": "नाग की पत्नियों ने हाथ जोड़ दया माँगी। कृष्ण ने उसे मारा नहीं — परिवार सहित रमणक द्वीप भेज दिया। यमुना फिर साफ़ हो गई।", "en": "His wives begged for mercy. Krishna spared him and sent the family to Ramanaka island. The Yamuna ran clean."}
+ ],
+ "source": {
+  "icon": "📖",
+  "kind_hi": "पुराण से",
+  "where": "भागवत पुराण · स्कंध 10 · अध्याय 16",
+  "hi": "‘गेंद यमुना में गिरी’ वाली बात इस अध्याय में नहीं, वह बाद की लोक-कथा है। यहाँ कृष्ण यमुना को ज़हर से मुक्त करने कूदते हैं।",
+  "en": "The 'ball fell in the river' detail isn't in this chapter; it's later folk telling. Here Krishna jumps in to free the Yamuna of poison."
+ },
+ "lesson": {
+  "hi": "सच्ची जीत दुश्मन को मिटाने में नहीं, ज़हर को मिटाने में है।",
+  "en": "Real victory isn't destroying the enemy. It's removing the poison."
+ },
+ "send_hi": "इसे उस दोस्त को भेजें जिसे माफ़ करना मुश्किल लगता है",
+ "send_en": "Send this to a friend who finds forgiving hard",
+ "next_hi": "रोज़ दोपहर 2 बजे · एक नई कथा"
+}
