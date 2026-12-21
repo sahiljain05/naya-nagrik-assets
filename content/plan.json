@@ -203,9 +203,10 @@
     "pillar": "Tameez",
     "hook": "Ladki ko ghoorna normal hai?",
     "habit": "Nazar ki bhi tameez hoti hai",
-    "status": "todo",
-    "buffer_post_id": null,
-    "instagram_url": null
+    "status": "scheduled",
+    "buffer_post_id": "6b290896757db72e6df31950",
+    "instagram_url": null,
+    "scheduled_for": "2026-12-22T19:00:00+05:30"
   },
   {
     "n": 22,
