@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn21",
+ "slug": "nn21",
+ "series": "Naya Nagrik #21",
+ "slides": [
+  {"panel": "posts/nn21/raw/p01.png", "title": "Ladki ko ghoorna normal hai?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Bunty ka funda:", "body": "\"Dekhne mein kya jaata hai? Kuch bola thodi.\"\nMetro, 40 minute ka safar.\nSaamne wali seat pe ek ladki kitaab padh rahi hai."},
+  {"panel": "posts/nn21/raw/p03.png", "title": "Ek stop. Do stop. Paanch stop.", "body": "Bunty ki nazar hat hi nahi rahi. Usne kitaab chehre ke aage kar li.", "mistake": true, "y": 90},
+  {"panel": "posts/nn21/raw/p04.png", "title": "Wo uthi aur coach badal liya.", "body": "Ek shabd nahi bola. Par uska poora safar kharab ho gaya.", "mistake": true, "y": 90},
+  {"panel": "posts/nn21/raw/p05.png", "title": "\"Maine toh kuch kiya hi nahi!\"", "body": "Pinky: \"Mere saath roz hota hai. Ghoorna bhi 'kuch' hai. Bas hum chup reh jaate hain.\"", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Ye sirf 'dekhna' nahi.", "body": "Ishaare, comment ya harkat se mahila ko apmaanit karna crime hai.\nPareshan ho toh: 112 (emergency) ya 181 (women helpline).", "small": "Source: Bharatiya Nyaya Sanhita 2023, Sec 79 (pehle IPC 509)."},
+  {"type": "text", "kind": "mirror", "title": "Ye aadat ban sakti hai.", "body": "Mumbai local ho ya Tokyo metro, achhe musafir apni duniya mein rehte hain: earphones, kitaab, phone.\nShehar alag, aadat same."},
+  {"type": "text", "kind": "rule", "title": "Nazar ki bhi tameez hoti hai.", "body": "Nazar mil gayi? Theek hai.\n3 second se zyada? Nazar hatao.\nDost ghoore toh topic badlo, usse rok do."},
+  {"panel": "posts/nn21/raw/p09.png", "title": "Ab Bunty apni duniya mein rehta hai.", "body": "Aur dost ghoorne laga toh bola: \"Bhai, nazar neeche. Ye tameez hai.\"", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo metro mein ghoorta rehta hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
