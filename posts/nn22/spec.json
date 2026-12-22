@@ -1,0 +1,78 @@
+{
+ "out": "posts/nn22",
+ "slug": "nn22",
+ "series": "Naya Nagrik #22",
+ "slides": [
+  {
+   "panel": "posts/nn22/raw/p01.png",
+   "title": "Paani ka nal khula chhod ke brush?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Bunty ka subah ka routine:",
+   "body": "Brush muh mein, phone haath mein.\nNal full speed pe.\n\"Paani toh aata hi rehta hai, yaar.\""
+  },
+  {
+   "panel": "posts/nn22/raw/p03.png",
+   "title": "Do minute brush. Paanch minute reels.",
+   "body": "Aur poore time nal chalta raha. Saaf paani seedha naali mein.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn22/raw/p04.png",
+   "title": "Agle din: tanki khaali.",
+   "body": "Society mein tanker ki line. Mummy baalti lekar khadi. Bunty: \"Paani gaya kahan?\"",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn22/raw/p05.png",
+   "title": "\"Tumhare nal se gaya, bhai.\"",
+   "body": "Pinky: \"Brush karte waqt nal band. Ek mug kaafi hai. Baaki paani kisi aur ki baalti ka tha.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Paani 'aata hi rehta' nahi.",
+   "body": "June 2019: Chennai ke chaaron bade reservoir lagbhag sookh gaye.\nShehar tankeron aur train se laaye paani pe chala.",
+   "small": "Source: Chennai water crisis reports, June-July 2019."
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Jawab bhi India mein hai.",
+   "body": "Tamil Nadu ne 2003 mein har building pe rainwater harvesting zaroori kiya.\nBadlaav kanoon se bhi aata hai, aadat se bhi.",
+   "small": "Source: Tamil Nadu Municipal Laws (Amendment) Ordinance, 2003."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Tap band, har din litre bachao.",
+   "body": "Brush: nal band, ek mug.\nShave: nal band, mug mein paani.\nTapakta nal? Aaj hi theek karao."
+  },
+  {
+   "panel": "posts/nn22/raw/p09.png",
+   "title": "Bunty ka naya routine.",
+   "body": "Nal band, mug mein paani. Aur ghar ka tapakta nal bhi theek karwa diya.",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo nal khula chhod ke brush karta hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
