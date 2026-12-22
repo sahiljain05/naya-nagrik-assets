@@ -1,0 +1,43 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "tag": "📖 भागवत पुराण · स्कंध 10",
+ "slides": [
+  {
+   "crop": "full",
+   "hi": "रुक्मिणी हरण का प्लान किसने बनाया?",
+   "en": "Who really planned Rukmini's 'abduction'?"
+  },
+  {
+   "crop": "mid",
+   "label": "कहानी",
+   "hi": "भाई रुक्मी ने रुक्मिणी की शादी शिशुपाल से तय कर दी। रुक्मिणी ने चुपचाप एक ब्राह्मण के हाथ कृष्ण को पत्र भेजा।",
+   "en": "Her brother fixed Rukmini's wedding to Shishupala. She quietly sent Krishna a letter through a brahmin."
+  },
+  {
+   "crop": "left",
+   "label": "मोड़",
+   "hi": "पत्र में पूरा प्लान था: शादी से एक दिन पहले मैं देवी मंदिर जाऊँगी, वहीं से मुझे ले जाना। न आए तो तप करके प्राण त्याग दूँगी।",
+   "en": "The letter had a plan: 'I'll visit the goddess temple the day before. Take me from there, or I'll give up my life.'"
+  },
+  {
+   "crop": "right",
+   "label": "अंत",
+   "hi": "कृष्ण एक ही रात में विदर्भ पहुँचे। मंदिर से लौटती रुक्मिणी को सबके सामने रथ पर बिठा लिया — ठीक उनके पत्र वाले प्लान से।",
+   "en": "Krishna reached Vidarbha in one night. As she left the temple, he took her onto his chariot, just as her letter planned."
+  }
+ ],
+ "source": {
+  "icon": "📖",
+  "kind_hi": "पुराण से",
+  "where": "भागवत पुराण · स्कंध 10 · 52.37–43 और 53",
+  "hi": "‘हरण’ सुनकर लगता है ज़बरदस्ती थी। पर 7 श्लोकों का पत्र रुक्मिणी ने खुद लिखा, प्लान भी उन्हीं का था। ब्राह्मण का नाम ग्रंथ में नहीं है।",
+  "en": "'Abduction' sounds forced, but Rukmini wrote the letter and the plan herself. The text never names the brahmin."
+ },
+ "lesson": {
+  "hi": "अपनी ज़िंदगी का फ़ैसला चुप रहकर नहीं, हिम्मत से लिया जाता है।",
+  "en": "Your life's big choices aren't made in silence. They're made with courage."
+ },
+ "send_hi": "इसे उस दोस्त को भेजें जो अपने दिल की बात कहने से डरता है",
+ "send_en": "Send this to a friend who's scared to speak their heart",
+ "next_hi": "रोज़ दोपहर 2 बजे · एक नई कथा"
+}
