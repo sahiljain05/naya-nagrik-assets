@@ -1,0 +1,43 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "tag": "📖 भागवत पुराण · स्कंध 10",
+ "slides": [
+  {
+   "crop": "full",
+   "hi": "राजा ने गरीब दोस्त के पैर धोए — क्यों?",
+   "en": "Why did a king wash a poor friend's feet?"
+  },
+  {
+   "crop": "mid",
+   "label": "कहानी",
+   "hi": "घर में खाने को कुछ नहीं था। पत्नी ने कहा, अपने बचपन के दोस्त कृष्ण के पास जाओ। भेंट के लिए बस मुट्ठी भर चिवड़ा।",
+   "en": "There was no food at home. His wife said, go to your childhood friend Krishna. The only gift: a handful of flattened rice."
+  },
+  {
+   "crop": "left",
+   "label": "मोड़",
+   "hi": "कृष्ण ने दूर से देखा, उठकर गले लगाया, अपने पलंग पर बिठाया और खुद उसके पैर धोए। रुक्मिणी पंखा झलती रहीं।",
+   "en": "Krishna saw him from afar, hugged him, seated him on his own bed and washed his feet himself. Rukmini fanned him."
+  },
+  {
+   "crop": "right",
+   "label": "अंत",
+   "hi": "शर्म से उसने चिवड़ा छिपाया, कुछ माँगा भी नहीं। कृष्ण ने पोटली खुद खोलकर खाई। घर लौटा तो झोपड़ी महल बन चुकी थी।",
+   "en": "Ashamed, he hid the rice and asked for nothing. Krishna opened the bundle and ate. Back home, his hut was a palace."
+  }
+ ],
+ "source": {
+  "icon": "📖",
+  "kind_hi": "पुराण से",
+  "where": "भागवत पुराण · स्कंध 10 · अध्याय 80–81",
+  "hi": "मूल श्लोक (10.80.6) में उनका नाम नहीं, बस ‘कृष्ण का एक ब्राह्मण मित्र’ है। ‘सुदामा’ नाम बाद की परंपरा से आया। आँसुओं से पैर धोना भी बाद की कविता है।",
+  "en": "The verse (10.80.6) only says 'a brahmin friend'. 'Sudama' comes from later tradition, and so do the tears that washed his feet."
+ },
+ "lesson": {
+  "hi": "सच्ची दोस्ती भेंट का आकार नहीं, दिल का प्यार देखती है।",
+  "en": "True friendship never weighs the gift, only the love in it."
+ },
+ "send_hi": "इसे उस दोस्त को भेजें जो हर हाल में आपके साथ रहा",
+ "send_en": "Send this to the friend who stood by you, no matter what",
+ "next_hi": "रोज़ दोपहर 2 बजे · एक नई कथा"
+}
