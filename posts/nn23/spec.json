@@ -1,0 +1,77 @@
+{
+ "out": "posts/nn23",
+ "slug": "nn23",
+ "series": "Naya Nagrik #23",
+ "slides": [
+  {
+   "panel": "posts/nn23/raw/p01.png",
+   "title": "Park ki bench todi kisne?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Shaam ko park mein Bunty:",
+   "body": "Bench pe baithna boring hai.\nUspe khade hoke selfie lena cool hai.\n\"Sarkari bench hai, kuch nahi hota.\""
+  },
+  {
+   "panel": "posts/nn23/raw/p03.png",
+   "title": "Selfie perfect. Phir: CRACK.",
+   "body": "Bench ka phatta toot gaya. Bunty hansa, nikal gaya.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn23/raw/p04.png",
+   "title": "Agli subah.",
+   "body": "Roz walk ke baad yahin baithne wale Sharma uncle aaj khade-khade saans le rahe the.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn23/raw/p05.png",
+   "title": "\"Ye bench free nahi thi, Bunty.\"",
+   "body": "Pinky: \"Public ke paise se bani thi. Nayi bhi public ke paise se banegi. Matlab tumhare bhi.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Public property todna jurm hai.",
+   "body": "Prevention of Damage to\nPublic Property Act, 1984:\nsaza 5 saal tak ki jail aur jurmana.",
+   "small": "Source: Prevention of Damage to Public Property Act, 1984, Section 3."
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Jawab bhi humare paas hai.",
+   "body": "Kai colonies mein log khud\npark sambhalte hain: paudhe,\nsafai, bench ki marammat.\nJo cheez apni lagti hai,\nuse koi nahi todta."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Public cheez = tumhari cheez.",
+   "body": "Bench pe baitho, khade mat ho.\nTooti cheez dikhe? Municipal helpline ya app pe report karo.\nDost tode toh roko."
+  },
+  {
+   "panel": "posts/nn23/raw/p09.png",
+   "title": "Bunty ne complaint daali.",
+   "body": "Bench theek hui. Ab Bunty ka selfie spot: Sharma uncle ke bagal mein, baith ke.",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo park ki bench pe khade hoke selfie leta hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
