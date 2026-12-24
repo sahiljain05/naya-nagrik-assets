@@ -233,9 +233,10 @@
   "pillar": "Queue",
   "hook": "Seat pe bag, saamne buzurg khade",
   "habit": "Seat log ke liye, bag ke liye nahi",
-  "status": "todo",
-  "buffer_post_id": null,
-  "instagram_url": null
+  "status": "scheduled",
+  "buffer_post_id": "6b2cfceacf4001168b714fe6",
+  "instagram_url": null,
+  "scheduled_for": "2026-12-25T19:00:00+05:30"
  },
  {
   "n": 25,
