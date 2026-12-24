@@ -1,0 +1,77 @@
+{
+ "out": "posts/nn24",
+ "slug": "nn24",
+ "series": "Naya Nagrik #24",
+ "slides": [
+  {
+   "panel": "posts/nn24/raw/p01.png",
+   "title": "Seat pe bag, saamne buzurg khade.",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Shaam ki metro. Bunty ka plan:",
+   "body": "Earphones in. Bag bagal wali seat pe.\n\"Koi baithega nahi toh\nlegroom bhi milega.\""
+  },
+  {
+   "panel": "posts/nn24/raw/p03.png",
+   "title": "Uncle ne seat ki taraf dekha.",
+   "body": "Bunty ne bag thapthapaya aur phone mein ghus gaya. \"Maine dekha hi nahi.\"",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn24/raw/p04.png",
+   "title": "Phir achanak brake.",
+   "body": "Uncle ladkhadaye, pole pakad ke bache. Bag aaram se baitha raha.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn24/raw/p05.png",
+   "title": "\"Ticket bag ka bhi liya tha?\"",
+   "body": "Pinky ne bag uthaya: \"Seat logon ke liye hai, Bunty. Bag ke liye god hai.\"",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Buzurg ke liye ek jhatka bhi bhaari.",
+   "body": "Umar ke saath balance\nkamzor hota hai.\nChalti train ka ek jhatka\nunhe gira sakta hai.\nIsliye metro mein unke liye\nseats reserved hoti hain.",
+   "small": "Source: Delhi Metro, senior citizen reserved seats."
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Ye hum roz dekhte hain.",
+   "body": "Bus mein koi college student\nbina kahe uth jaata hai.\nKoi aunty bachche ko god mein\nle leti hai taaki seat khali ho.\nBas wahi habit sabki ho."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Ek seat = ek insaan.",
+   "body": "Bag god mein ya rack pe.\nBuzurg, pregnant, divyang ya\nbachche wale dikhe? Seat do.\nEarphones lage hon, aankhen khuli rakho."
+  },
+  {
+   "panel": "posts/nn24/raw/p09.png",
+   "title": "Agle din Bunty khada tha.",
+   "body": "Bag aage, seat uncle ki. Uncle ka thumbs up legroom se zyada accha laga.",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo metro mein bag ko seat pe bithata hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
