@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn25",
+ "slug": "nn25",
+ "series": "Naya Nagrik #25",
+ "slides": [
+  {"panel": "posts/nn25/raw/p01.png", "title": "Wrong side se 30 second bachaye.", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "College late. Bunty ka shortcut:", "body": "U-turn 300 meter aage hai.\n\"Itna ghoom ke kaun jaaye?\nBas thoda sa wrong side.\""},
+  {"panel": "posts/nn25/raw/p03.png", "title": "Scooter ulti disha mein.", "body": "Saamne se gaadiyan, Bunty kinare se. \"Bas 30 second ki baat hai.\"", "mistake": true, "y": 90},
+  {"panel": "posts/nn25/raw/p04.png", "title": "Mod pe achanak ek bike.", "body": "Biker ko pata hi nahi tha koi ulta aa raha hai. Dono ne zor se brake maara.", "mistake": true, "y": 90},
+  {"panel": "posts/nn25/raw/p05.png", "title": "\"30 second bachaye ya zindagi daav pe lagayi?\"", "body": "Pinky: \"Saamne wala tumhe expect hi nahi karta, Bunty.\"", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Ulti disha mein speed jud jaati hai.", "body": "Tum 30 pe, woh 40 pe.\nDono ke beech ka gap\n70 km/h ki speed se\nband hota hai.\nAur saamne wala tumhe\ndhoondh bhi nahi raha.", "small": "Source: MoRTH, Road Accidents in India: wrong-side driving\nis listed among traffic violations behind accidents."},
+  {"type": "text", "kind": "mirror", "title": "Ye hum roz dekhte hain.", "body": "Auto bhaiya 300 meter aage\njaake U-turn lete hain.\nSchool van wale uncle\nkabhi shortcut nahi lete.\nBas wahi patience sabka ho."},
+  {"type": "text", "kind": "rule", "title": "Lambi U-turn, lambi zindagi.", "body": "Apni lane, apni disha.\nU-turn door hai? Ghoom ke jao.\nLate ho rahe ho?\n2 minute pehle niklo,\nwrong side se nahi."},
+  {"panel": "posts/nn25/raw/p09.png", "title": "Agle din Bunty U-turn tak gaya.", "body": "Do minute zyada lage. Par college pahuncha toh dil ki dhadkan normal thi.", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo 'bas thoda sa' wrong side chalata hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
