@@ -1,0 +1,89 @@
+{
+"handle": "@krishna.speaks.truth",
+"slides": [
+{
+"crop": "full",
+"lines": [
+{
+"who": "me",
+"text": "रोहन ने नई car ली… 'Congrats' लिखा, पर अंदर से जल गया।"
+},
+{
+"who": "k",
+"text": "जलन रोहन से है, या car से?"
+}
+]
+},
+{
+"crop": "left",
+"lines": [
+{
+"who": "me",
+"text": "पता नहीं… college में वो backbench पर सोता था, और आज मुझसे आगे है।"
+}
+]
+},
+{
+"crop": "right",
+"lines": [
+{
+"who": "k",
+"text": "तो दुख उसकी car का है… या अपनी कहानी का?"
+}
+]
+},
+{
+"crop": "left",
+"lines": [
+{
+"who": "me",
+"text": "शायद अपनी का। लगता है मैंने ही कहीं कुछ गलत कर दिया।"
+}
+]
+},
+{
+"crop": "right",
+"lines": [
+{
+"who": "k",
+"text": "और इस जलन से तुम्हारी कहानी में एक भी पन्ना जुड़ा?"
+}
+]
+},
+{
+"crop": "left",
+"lines": [
+{
+"who": "me",
+"text": "नहीं… रात भर बस उसकी story देखता रहा।"
+}
+]
+},
+{
+"crop": "right",
+"lines": [
+{
+"who": "k",
+"text": "जलन पहले तुम्हें ही जलाती है… उसे नहीं।"
+}
+]
+},
+{
+"crop": "full",
+"lines": [
+{
+"who": "k",
+"text": "उसकी खुशी में शामिल हो जाओ… और अपनी राह पर लौट आओ।"
+}
+]
+}
+],
+"verse": {
+"ref": "12.13",
+"sanskrit": "अद्वेष्टा सर्वभूतानां मैत्रः करुण एव च ।\nनिर्ममो निरहङ्कारः समदुःखसुखः क्षमी ॥",
+"hi": "किसी से द्वेष नहीं, सबसे मित्रता और दया; 'मैं-मेरा' से मुक्त, सुख-दुख में एक-सा और क्षमा करने वाला।",
+"en": "No ill will for anyone; friendly, kind, free of ego, steady in joy and sorrow, forgiving."
+},
+"send_hi": "इसे उस दोस्त को भेजें जो दूसरों की stories देखकर खुद को छोटा समझने लगता है",
+"send_en": "Send this to the friend who feels small after scrolling through others' wins"
+}
