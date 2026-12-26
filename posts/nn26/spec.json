@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn26",
+ "slug": "nn26",
+ "series": "Naya Nagrik #26",
+ "slides": [
+  {"panel": "posts/nn26/raw/p01.png", "title": "Mawlynnong: Asia ka sabse saaf gaon kaise bana?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Trip: Meghalaya ka Mawlynnong.", "body": "Pathar ke saaf raaste, phool,\nhar kone pe bamboo ki tokri.\nBunty: \"Itna saaf?\nPakka shoot ke liye kiya hoga.\""},
+  {"panel": "posts/nn26/raw/p03.png", "title": "Chips khatam. Wrapper haath mein.", "body": "Bunty: \"Ek chhota sa wrapper. Kisko pata chalega?\"", "mistake": true, "y": 90},
+  {"panel": "posts/nn26/raw/p04.png", "title": "Tabhi ek bachcha ruka.", "body": "Raaste se ek sookha patta uthaya, bamboo ki tokri mein daala. Bunty wahin jam gaya.", "mistake": true, "y": 90},
+  {"panel": "posts/nn26/raw/p05.png", "title": "Yahan koi \"safai wala aayega\" nahi bolta.", "body": "Pinky: \"Har ghar apna raasta khud saaf karta hai, Bunty. Bachche bhi.\"", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Kamaal machine ka nahi, aadat ka hai.", "body": "2003 mein Discover India\nmagazine ne isse Asia ka\nsabse saaf gaon kaha.\nKachra bamboo ki tokriyon\nmein jaata hai, phir gaddhe\nmein khaad banta hai.", "small": "Source: Discover India magazine (2003), as widely reported\nin Indian media; Mawlynnong, East Khasi Hills, Meghalaya."},
+  {"type": "text", "kind": "mirror", "title": "Mawlynnong hum sab ke paas hai.", "body": "Colony ke woh uncle jo subah\napni gali khud saaf karte hain.\nWoh aunty jo bachchon ko\nwrapper jeb mein rakhna\nsikhati hain. Wahi shuruaat hai."},
+  {"type": "text", "kind": "rule", "title": "Apni gali, apni zimmedari.", "body": "Kachra haath mein?\nDustbin tak le jao.\nDustbin nahi mila?\nBag mein rakho, ghar pe phenko.\nSafai sabki aadat hai."},
+  {"panel": "posts/nn26/raw/p09.png", "title": "Ghar wapas, Bunty ki nayi aadat.", "body": "Backpack pe chhoti thaili. Wrapper usmein, phir dustbin mein. Pinky: \"Mawlynnong mode on!\"", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo sochta hai 'ek wrapper se kya hoga'.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
