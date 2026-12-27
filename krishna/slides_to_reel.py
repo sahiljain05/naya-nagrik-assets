@@ -77,6 +77,8 @@ def bansuri_tanpura(seconds, seed=0, sr=44100):
             breath = np.convolve(rng.standard_normal(m), np.ones(40) / 40, 'same') * 0.05
             e = np.minimum(1, tm / 0.12) * np.minimum(1, (dur - tm) / 0.25)
             s0 = int(pos * sr); e0 = min(n, s0 + m)
+            if s0 >= n:
+                break
             mel[s0:e0] += ((tone + breath) * e)[:e0 - s0]
             pos += dur
         pos += float(rng.choice([1.0, 1.5, 2.0]))
