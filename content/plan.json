@@ -263,9 +263,10 @@
   "pillar": "Online",
   "hook": "Videsh ki video pe India ki burai",
   "habit": "Desh ki galti sudharo, uska mazaak nahi",
-  "status": "todo",
-  "buffer_post_id": null,
-  "instagram_url": null
+  "status": "scheduled",
+  "buffer_post_id": "6b30f1b3099bea9d03f9c411",
+  "instagram_url": null,
+  "scheduled_for": "2026-12-28T19:00:00+05:30"
  },
  {
   "n": 28,
