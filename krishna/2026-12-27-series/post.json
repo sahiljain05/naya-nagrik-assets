@@ -1,0 +1,11 @@
+{"series_hi":"कृष्ण से पूछो","series_en":"Ask Krishna","handle":"@krishna.speaks.truth","slides":[
+ {"type":"cover","tag":"ASK KRISHNA 4 · GITA 12.18","hi":"“हर काम से पहले डर — लोग क्या कहेंगे?”","en":"“Before every step: what will people say?”"},
+ {"type":"text","label_hi":"आपका सवाल","label_en":"Your Question","hi":"सच यह है: लोग आपके बारे में उतना नहीं सोचते, जितना आप डरते हैं। गीता में कृष्ण बताते हैं कि स्थिर इंसान इज़्ज़त और बेइज़्ज़ती, दोनों में एक-सा रहता है।","en":"Truth is, people think about you far less than you fear. In the Gita, Krishna says a steady person stays the same in honour and in insult."},
+ {"type":"verse","ref":"12.18","sanskrit":"समः शत्रौ च मित्रे च तथा मानापमानयोः ।\nशीतोष्णसुखदुःखेषु समः सङ्गविवर्जितः ॥","translit":"samaḥ śatrau ca mitre ca tathā mānāpamānayoḥ\nśītoṣṇa-sukha-duḥkheṣu samaḥ saṅga-vivarjitaḥ"},
+ {"type":"meaning","ref":"12.18","hi":"जो दुश्मन और दोस्त, इज़्ज़त और बेइज़्ज़ती, सर्दी-गर्मी और सुख-दुख में एक-सा रहता है, और किसी चीज़ से चिपकता नहीं, वही भीतर से स्थिर है।","en":"One who stays the same toward foe and friend, in honour and insult, in cold and heat, joy and sorrow, and clings to nothing, is steady within."},
+ {"type":"points","label_hi":"कृष्ण का जवाब","label_en":"Krishna's Answer","items":[
+  {"hi":"बस इतना पूछें: क्या यह काम सही है?","en":"Ask one thing: is this the right thing to do?"},
+  {"hi":"तारीफ़ से फूलें नहीं, निंदा से टूटें नहीं","en":"Don't swell at praise, don't break at blame"},
+  {"hi":"सलाह उनसे लें जो आपका भला चाहते हैं","en":"Take advice from people who wish you well"}]},
+ {"type":"lesson","hi":"लोगों की राय मौसम जैसी है: आज कुछ, कल कुछ। अपनी दिशा उस पर मत टिकाइए।","en":"People's opinions are like the weather: one thing today, another tomorrow. Don't set your direction by them."},
+ {"type":"cta","send_hi":"इसे उसे भेजें जो ‘लोग क्या कहेंगे’ सोचकर रुका हुआ है","send_en":"Send this to someone holding back because of “what will people say”","next_hi":"💬 लोगों के डर से आपने कौन-सा काम टाला? अपना सवाल कमेंट करें — अगले रविवार गीता से जवाब"}]}
