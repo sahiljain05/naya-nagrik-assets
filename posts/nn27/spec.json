@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn27",
+ "slug": "nn27",
+ "series": "Naya Nagrik #27",
+ "slides": [
+  {"panel": "posts/nn27/raw/p01.png", "title": "Videsh ki video pe India ki burai", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Raat ka scroll.", "body": "Ek videshi creator ki video:\nIndian sadak pe toota footpath.\nComments mein Indians hi\nhas rahe hain:\n\"India kabhi nahi sudhrega.\""},
+  {"panel": "posts/nn27/raw/p03.png", "title": "Bunty ne bhi likh diya.", "body": "\"Hum log hi aise hain, bro. Only in India.\" Hasi wala emoji, post.", "mistake": true, "y": 90},
+  {"panel": "posts/nn27/raw/p04.png", "title": "Comment pe 5,000 likes.", "body": "Agle din college mein ek junior: \"Jab Indians khud bolte hain, toh sach hi hoga.\"", "mistake": true, "y": 90},
+  {"panel": "posts/nn27/raw/p05.png", "title": "Pinky: \"Burai karna easy hai.\"", "body": "\"Galti dikhi thi na? Toh kabhi uski shikayat ki? Ya sirf meme banaya?\"", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Criticism aur mazaak alag hain.", "body": "Criticism: galti + hal.\nMazaak: sirf hasi.\nPehle se cheezein badalti hain.\nDoosre se sirf video\naur viral hoti hai."},
+  {"type": "text", "kind": "mirror", "title": "Log pehle se kar rahe hain.", "body": "Kai log galti dekh ke hasne\nke bajaye report karte hain:\ntoota footpath, kachra, khula\nmanhole. Shehar ki helpline,\nSwachhata app, CPGRAMS\njaise portal isi liye hain."},
+  {"type": "text", "kind": "rule", "title": "Desh ki galti sudharo, uska mazaak nahi.", "body": "Galti dikhi? Izzat se batao.\nShikayat karo, sahi jagah pe.\nApne hisse ka kaam karo.\nHasi se kuch nahi badalta."},
+  {"panel": "posts/nn27/raw/p09.png", "title": "Bunty ka naya comment.", "body": "Purana delete. Gali ke kachre ki photo kheench ke report bhi kar di. Pinky: \"Ab bani baat!\"", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo har 'Only in India' video pe hasta hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
