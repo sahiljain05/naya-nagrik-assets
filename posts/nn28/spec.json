@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn28",
+ "slug": "nn28",
+ "series": "Naya Nagrik #28",
+ "slides": [
+  {"panel": "posts/nn28/raw/p01.png", "title": "Hotel room chhodte waqt kaisa dikhta hai?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Pehla trip abroad.", "body": "Bunty aur Pinky, college\ngang ke saath, 3 din ka\nhotel stay. Full masti.\nAaj checkout ka din hai."},
+  {"panel": "posts/nn28/raw/p03.png", "title": "Bunty: \"Chill, paise diye hain.\"", "body": "Towel zameen pe, chips bed pe, AC aur lights on. \"Hotel wale saaf kar denge na.\"", "mistake": true, "y": 90},
+  {"panel": "posts/nn28/raw/p04.png", "title": "Housekeeping didi ne darwaza khola.", "body": "Ek ghanta extra safai. Agla mehmaan late. Unke liye tum Bunty nahi, \"India se aaye guest\" ho.", "mistake": true, "y": 90},
+  {"panel": "posts/nn28/raw/p05.png", "title": "Ab Pinky ka room dekho.", "body": "Towel ek jagah, kachra bin mein, lights off. Bed pe ek chhota \"Thank you\" note.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Paise diye, izzat nahi kharidi.", "label": "KYUN ZAROORI HAI?", "body": "Room saaf karna unki job hai,\ntumhara faltu kachra nahi.\nGila towel, phenka khana,\nkhali room mein chalta AC:\nsab extra kaam aur\nbijli ki barbaadi."},
+  {"type": "text", "kind": "mirror", "title": "Atithi bhi tameez rakhta hai.", "body": "Kisi rishtedaar ke ghar\nrukte ho, toh bistar theek\nkarke hi nikalte ho na?\nWahi ghar wali aadat\nhotel mein bhi chalegi."},
+  {"type": "text", "kind": "rule", "title": "Mehmaan bano, toofan nahi.", "body": "Kachra bin mein.\nTowel ek jagah.\nLights, AC off.\nAur ek chhota sa thank you."},
+  {"panel": "posts/nn28/raw/p09.png", "title": "Bunty ka agla checkout.", "body": "5 minute ki safai, lights off, didi ko \"Thank you\". Pinky: \"Ye hua India ka asli review!\"", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo hotel room ko kabaadkhana bana ke aata hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
