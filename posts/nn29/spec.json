@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn29",
+ "slug": "nn29",
+ "series": "Naya Nagrik #29",
+ "slides": [
+  {"panel": "posts/nn29/raw/p01.png", "title": "Indore ne kaise kar dikhaya?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Bunty ka dialogue.", "body": "\"Hamare shehar mein\nkuch nahi badal sakta.\nSab aise hi hain.\"\nPinky: \"Ek kahani sunoge?\""},
+  {"panel": "posts/nn29/raw/p03.png", "title": "Bunty ka system: ek thaila, sab kuch.", "body": "Chhilke, plastic, bottle: sab ek bag mein. Bag gali ke kone pe. \"Nagar nigam dekh lega.\"", "mistake": true, "y": 90},
+  {"panel": "posts/nn29/raw/p04.png", "title": "Kone ka dher, roz bada.", "body": "Kutte bag phaadte hain. Mixed kachra recycle nahi hota. Safai wale bhaiya ke paas bas dher bachta hai.", "mistake": true, "y": 90},
+  {"panel": "posts/nn29/raw/p05.png", "title": "Indore mein subah ka scene.", "body": "Kachra gaadi gaana bajate aati hai. Har ghar do dabbe deta hai: geela alag, sukha alag.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "System + aadat = saaf shehar", "label": "KYUN KAAM KARTA HAI?", "body": "Gaadi roz ghar tak aati hai.\nLog ghar pe hi kachra\nalag karte hain.\nGeele kachre se Bio-CNG\nbanti hai, jo city buses\nchalati hai.", "small": "Swachh Survekshan mein lagatar 7 baar No.1 (2017-2023). Source: MoHUA"},
+  {"type": "text", "kind": "mirror", "title": "Ye apne desh ki kahani hai.", "body": "Indore bhi pehle top\npe nahi tha.\nNagar nigam ne system diya,\nlogon ne aadat badli.\nShehar wahi, log wahi."},
+  {"type": "text", "kind": "rule", "title": "Do dabbe, ek aadat.", "body": "Geela alag. Sukha alag.\nKachra gaadi ko do,\nkone ko nahi.\nShehar ghar se\nbadalta hai."},
+  {"panel": "posts/nn29/raw/p09.png", "title": "Bunty ka naya system.", "body": "Kitchen mein do dabbe. Gaadi aayi, kachra diya. Bunty: \"Kone wala dher ab mera nahi!\"", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo kehta hai \"Hamara shehar kabhi nahi sudhrega.\"", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
