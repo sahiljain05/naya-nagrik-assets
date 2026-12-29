@@ -283,9 +283,10 @@
   "pillar": "Desh Badlo",
   "hook": "Indore ne kaise kar dikhaya?",
   "habit": "System + aadat = saaf shehar",
-  "status": "todo",
-  "buffer_post_id": null,
-  "instagram_url": null
+  "status": "scheduled",
+  "buffer_post_id": "6b339502b7d19f5a76e9a6c0",
+  "instagram_url": null,
+  "scheduled_for": "2026-12-30T19:00:00+05:30"
  },
  {
   "n": 30,
