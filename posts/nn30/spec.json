@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn30",
+ "slug": "nn30",
+ "series": "Naya Nagrik #30",
+ "slides": [
+  {"panel": "posts/nn30/raw/p01.png", "title": "Sorry bolna weakness hai?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Bunty ka funda.", "body": "\"Sorry bolne se\nbanda chhota lagta hai.\nMain kabhi nahi bolta.\"\nPinky: \"Achha? Dekhte hain.\""},
+  {"panel": "posts/nn30/raw/p03.png", "title": "Bag ghooma, chai giri.", "body": "Dost ki notebook geeli. Bunty: \"Toh? Table pe rakhi kyun thi?\" Sorry? Bilkul nahi.", "mistake": true, "y": 90},
+  {"panel": "posts/nn30/raw/p04.png", "title": "Chhoti galti, bada scene.", "body": "Awaazein oonchi, poori canteen dekh rahi. Dosti mein daraar. Ek shabd sab bacha sakta tha.", "mistake": true, "y": 90},
+  {"panel": "posts/nn30/raw/p05.png", "title": "Pinky bhi takrayi.", "body": "Uncle ke samose gire. Pinky turant: \"Sorry uncle!\" aur madad ki. Uncle hans diye. Scene khatam, 10 second mein.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Sorry = galti maani, jhagda khatam", "label": "KYUN KAAM KARTA HAI?", "body": "Sorry bolne se galti\nbadi nahi hoti,\njhagda chhota hota hai.\nSaamne wala defence chhod\nke baat sunta hai.\nAur bharosa badhta hai."},
+  {"type": "text", "kind": "mirror", "title": "Ye toh apni hi seekh hai.", "body": "Dadi-nani bachpan se\nsikhati aayi hain:\n\"Please bolo, thank you bolo,\ngalti ho toh maafi maango.\"\nTehzeeb humari apni hai."},
+  {"type": "text", "kind": "rule", "title": "Teen jaadui shabd.", "body": "Please: maangne se pehle.\nThank you: milne ke baad.\nSorry: galti hote hi.\nEgo nahi jaata,\nizzat aati hai."},
+  {"panel": "posts/nn30/raw/p09.png", "title": "Bunty ka naya funda.", "body": "Agle din nayi notebook aur garam chai. \"Sorry yaar, galti meri thi.\" Dost wapas, dil bhi.", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo kabhi sorry nahi bolta.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
