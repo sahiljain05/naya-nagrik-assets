@@ -293,9 +293,10 @@
   "pillar": "Tameez",
   "hook": "Sorry bolna weakness hai?",
   "habit": "Sorry, please, thank you = strength",
-  "status": "todo",
-  "buffer_post_id": null,
-  "instagram_url": null
+  "status": "scheduled",
+  "buffer_post_id": "6b34e622066df54c82720faf",
+  "instagram_url": null,
+  "scheduled_for": "2026-12-31T19:00:00+05:30"
  },
  {
   "id": "R1",
@@ -344,5 +345,275 @@
   "status": "scheduled",
   "buffer_post_id": "6b16943446c4dc5d5a3289a9",
   "scheduled_for": "2026-12-08T19:00:00+05:30"
+ },
+ {
+  "n": 31,
+  "pillar": "Swachh",
+  "hook": "Bus ki khidki se wrapper bahar?",
+  "habit": "Kachra bag mein rakho, dustbin mein daalo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 32,
+  "pillar": "Road",
+  "hook": "Phone pe baat, haath mein steering",
+  "habit": "Driving ke time phone nahi",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 33,
+  "pillar": "Queue",
+  "hook": "ATM ke peeche saans lene wala banda",
+  "habit": "Doosre ko personal space do",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 34,
+  "pillar": "Abroad",
+  "hook": "Singapore ki chewing gum wali kahani",
+  "habit": "Rule tab tak, jab tak aadat na bane",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 35,
+  "pillar": "Public Property",
+  "hook": "Railway seat ka cover kisne phaada?",
+  "habit": "Public cheez = meri cheez, sambhal ke",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 36,
+  "pillar": "Tameez",
+  "hook": "Auto wale bhaiya ko 'tu' kyun?",
+  "habit": "Sabse 'aap' se baat",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 37,
+  "pillar": "Desh Badlo",
+  "hook": "Ek dustbin ne mohalla badal diya",
+  "habit": "Chhota kadam, bada asar",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 38,
+  "pillar": "Online",
+  "hook": "Forward karne se pehle check kiya?",
+  "habit": "Fake news aage mat bhejo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 39,
+  "pillar": "Public Space",
+  "hook": "Library mein loud phone call",
+  "habit": "Shant jagah pe awaaz dheemi",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 40,
+  "pillar": "Swachh",
+  "hook": "Pet dog ki potty kaun uthayega?",
+  "habit": "Apne pet ka kachra khud saaf karo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 41,
+  "pillar": "Road",
+  "hook": "Double parking, poori gali jam",
+  "habit": "Sahi jagah park karo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 42,
+  "pillar": "Queue",
+  "hook": "Hospital OPD mein 'bas ek minute'",
+  "habit": "Line mein sab barabar",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 43,
+  "pillar": "Abroad",
+  "hook": "Tourist spot pe selfie ke liye railing paar",
+  "habit": "Safety rules sabke liye",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 44,
+  "pillar": "Public Property",
+  "hook": "Metro ke pole pe latakna mazaa hai?",
+  "habit": "Public cheezon ko dhang se use karo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 45,
+  "pillar": "Tameez",
+  "hook": "Waiter ko chutki bajake bulana",
+  "habit": "Har kaam wale ki izzat",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 46,
+  "pillar": "Desh Badlo",
+  "hook": "Ped lagaya, selfie li, phir bhool gaye?",
+  "habit": "Paudha lagao aur paani bhi do",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 47,
+  "pillar": "Online",
+  "hook": "Kisi ki photo bina pooche post?",
+  "habit": "Consent ke bina share nahi",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 48,
+  "pillar": "Public Space",
+  "hook": "Shaadi ka DJ raat 1 baje tak",
+  "habit": "Padosiyon ki neend ka khayal",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 49,
+  "pillar": "Swachh",
+  "hook": "Nadi mein pooja ka saamaan, plastic ke saath?",
+  "habit": "Paani ko saaf rakho",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 50,
+  "pillar": "Road",
+  "hook": "Footpath pe bike chalana shortcut hai?",
+  "habit": "Footpath paidal walon ka",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 51,
+  "pillar": "Queue",
+  "hook": "Lift mein pehle utarne do",
+  "habit": "Pehle nikalne do, phir ghuso",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 52,
+  "pillar": "Abroad",
+  "hook": "Japan ki train 1 minute late kyun nahi hoti?",
+  "habit": "Waqt ki izzat, sabki izzat",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 53,
+  "pillar": "Public Property",
+  "hook": "Toilet use kiya, flush bhool gaye?",
+  "habit": "Agle insaan ke liye saaf chhodo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 54,
+  "pillar": "Tameez",
+  "hook": "Kisi ki baat beech mein kaatna",
+  "habit": "Poori baat suno, phir bolo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 55,
+  "pillar": "Desh Badlo",
+  "hook": "Vote dena boring hai?",
+  "habit": "Har vote ginti mein aata hai",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 56,
+  "pillar": "Online",
+  "hook": "Gaming mein gaali dena normal hai?",
+  "habit": "Online bhi tameez",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 57,
+  "pillar": "Public Space",
+  "hook": "Cinema hall mein phone ki torch",
+  "habit": "Doosron ka experience kharab mat karo",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 58,
+  "pillar": "Swachh",
+  "hook": "Diwali ke baad gali kaun saaf karega?",
+  "habit": "Apna kachra khud sametna",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 59,
+  "pillar": "Road",
+  "hook": "Pedestrian ko dekh ke speed badhana?",
+  "habit": "Zebra pe paidal ko pehle jaane do",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
+ },
+ {
+  "n": 60,
+  "pillar": "Tameez",
+  "hook": "Bujurg ko 'uncle, jaldi karo'",
+  "habit": "Bade logon ke saath sabr",
+  "status": "todo",
+  "buffer_post_id": null,
+  "instagram_url": null
  }
 ]
