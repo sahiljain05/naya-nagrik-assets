@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn31",
+ "slug": "nn31",
+ "series": "Naya Nagrik #31",
+ "slides": [
+  {"panel": "posts/nn31/raw/p01.png", "title": "Bus ki khidki se wrapper bahar?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Bunty ka road trip.", "body": "Bus mein chips, biscuit, juice.\nPacket khatam hote hi plan ready:\n\"Khidki khuli hai na.\nBahar phenk do.\"\nPinky: \"Ruk ja zara.\""},
+  {"panel": "posts/nn31/raw/p03.png", "title": "Whoosh. Wrapper bahar.", "body": "Bunty: \"Bus chal rahi hai, kisko pata chalega?\" Highway ke kinare ek aur packet jud gaya.", "mistake": true, "y": 90},
+  {"panel": "posts/nn31/raw/p04.png", "title": "Ek packet, hazaar bus.", "body": "Har bus se thoda kachra. Highway ka kinara plastic ki line ban gaya. Gaay wahi chaba rahi hai.", "mistake": true, "y": 90},
+  {"panel": "posts/nn31/raw/p05.png", "title": "Pinky ka jugaad.", "body": "Sling bag se khaali paper bag nikla. \"Ye meri chalti-phirti dustbin.\" Aage wali aunty ne bhi packet daal diya.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "Plastic gayab nahi hota.", "label": "KYUN ZAROORI HAI?", "body": "Khidki se gaya wrapper\nwahin pada rehta hai,\nsaalon tak, tukdon mein.\nNaaliyan band karta hai,\njaanwar use kha lete hain."},
+  {"type": "text", "kind": "mirror", "title": "Apne yahan bhi ho raha hai.", "body": "Meghalaya ke Mawlynnong gaon mein\nraaste pe bamboo ki dustbin\nlagi hain, aur log\nkachra unhi mein daalte hain.\nAadat ho toh sab mumkin."},
+  {"type": "text", "kind": "rule", "title": "Khidki se sirf hawa aaye.", "body": "Wrapper bag mein rakho.\nStop aaye, dustbin mein daalo.\nEk chhota paper bag\nhamesha saath rakho."},
+  {"panel": "posts/nn31/raw/p09.png", "title": "Bunty ka naya safar.", "body": "Dhaba stop pe Bunty ne poora bag dustbin mein daala. \"Highway bhi toh apna hi hai yaar.\"", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo bus ki khidki se kachra phenkta hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
