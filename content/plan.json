@@ -361,9 +361,10 @@
   "pillar": "Road",
   "hook": "Phone pe baat, haath mein steering",
   "habit": "Driving ke time phone nahi",
-  "status": "todo",
-  "buffer_post_id": null,
-  "instagram_url": null
+  "status": "scheduled",
+  "buffer_post_id": "6b37892f4ded4d9c91e5308e",
+  "instagram_url": null,
+  "scheduled_for": "2027-01-02T19:00:00+05:30"
  },
  {
   "n": 33,
