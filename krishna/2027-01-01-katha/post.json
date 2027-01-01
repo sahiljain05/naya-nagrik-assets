@@ -1,0 +1,49 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "katha": "Katha 39",
+ "tag": "📜 महाभारत · आदि पर्व",
+ "slides": [
+  {
+   "crop": "full",
+   "hi": "अर्जुन को चिड़िया की आँख दिखी? ग्रंथ क्या कहता है?",
+   "en": "Did Arjuna really see only the bird's eye?"
+  },
+  {
+   "crop": "mid",
+   "label": "आपने सुना है",
+   "hi": "द्रोण ने पेड़ पर चिड़िया रखी। सबको पेड़, पत्ते, साथी दिखे। अर्जुन बोले: मुझे सिर्फ़ चिड़िया की आँख दिख रही है।",
+   "en": "Drona set a bird on a tree. Others saw the tree, leaves, friends. Arjuna said: I see only the bird's eye."
+  },
+  {
+   "crop": "left",
+   "label": "ग्रंथ क्या कहता है",
+   "chip": "📜 आदि पर्व · खंड 134–135",
+   "hi": "ग्रंथ में 'आँख' है ही नहीं। चिड़िया असली नहीं, बनावटी थी। अर्जुन ने कहा: मुझे बस उसका सिर दिख रहा है, धड़ भी नहीं।",
+   "en": "The text has no 'eye'. The bird was artificial. Arjuna said: I see only its head, not even its body."
+  },
+  {
+   "crop": "right",
+   "label": "मोड़",
+   "chip": "📜 आदि पर्व · खंड 134",
+   "hi": "पहले युधिष्ठिर से पूछा गया। उन्हें पेड़, गुरु, भाई, चिड़िया सब दिखे। द्रोण बोले: अलग हट जाओ। दुर्योधन, भीम, बाकी सबका यही हाल।",
+   "en": "Yudhishthira was asked first: tree, teacher, brothers, bird, all of it. 'Stand aside,' said Drona. Duryodhana, Bhima, everyone: the same."
+  },
+  {
+   "crop": "full",
+   "label": "अंत",
+   "chip": "📜 आदि पर्व · खंड 135",
+   "hi": "द्रोण खुशी से रोमांचित हो उठे और बोले: छोड़ो तीर। अर्जुन का तीर लकड़ी की चिड़िया का सिर काटकर नीचे ले आया।",
+   "en": "Thrilled, Drona said: shoot. Arjuna's arrow took the wooden bird's head clean off and brought it down."
+  }
+ ],
+ "lesson": {
+  "hi": "ध्यान का मतलब कम देखना नहीं, सिर्फ़ ज़रूरी देखना है। आज अपने लक्ष्य का 'सिर' पहचानें, बाकी शोर छोड़ दें।",
+  "en": "Focus isn't seeing less, it's seeing only what matters. Find the 'head' of your goal today and let the noise go."
+ },
+ "tomorrow": {
+  "hi": "कल Katha 40: एक और मशहूर कथा, ग्रंथ की कसौटी पर",
+  "en": "Tomorrow: another famous story, checked against the text"
+ },
+ "question": "आपने कौन-सा सुना था — आँख वाला या सिर वाला?",
+ "send_hi": "इसे उस दोस्त को भेजें जिसका ध्यान हर जगह भटकता है"
+}
