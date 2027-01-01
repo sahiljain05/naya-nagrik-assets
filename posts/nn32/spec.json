@@ -1,0 +1,78 @@
+{
+ "out": "posts/nn32",
+ "slug": "nn32",
+ "series": "Naya Nagrik #32",
+ "slides": [
+  {
+   "panel": "posts/nn32/raw/p01.png",
+   "title": "Phone pe baat, haath mein steering?",
+   "body": "",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "plain",
+   "title": "Bunty ko papa ki gaadi mili.",
+   "body": "Pinky ko college chhodna hai.\nPhone baja: \"Haan bhai, bol.\"\nPhone kandhe pe,\nek haath steering pe.\nPinky: \"Bunty, road dekh.\""
+  },
+  {
+   "panel": "posts/nn32/raw/p03.png",
+   "title": "\"Bas ek message, do second.\"",
+   "body": "Nazar phone pe, gaadi chal rahi hai. Aage red light aur zebra crossing aa rahe hain.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn32/raw/p04.png",
+   "title": "Screech!",
+   "body": "Scooter wali aunty se bas kuch kadam pehle gaadi ruki. Sab theek, par do second mein kuch bhi ho sakta tha.",
+   "mistake": true,
+   "y": 90
+  },
+  {
+   "panel": "posts/nn32/raw/p05.png",
+   "title": "Pinky ne phone le liya.",
+   "body": "\"Calls main sambhaal lungi. Tu bas road sambhaal.\" Bunty ne dono haath steering pe rakh diye.",
+   "y": 90
+  },
+  {
+   "type": "text",
+   "kind": "fact",
+   "title": "Do second = andhe ho kar chalna.",
+   "label": "KYUN ZAROORI HAI?",
+   "body": "Message padhne mein nazar\nroad se hat jaati hai.\nGaadi bina dekhe chalti rehti hai.\nKaanoon: haath mein phone\nle kar driving = dangerous driving.",
+   "small": "Source: Motor Vehicles Act 1988, Section 184"
+  },
+  {
+   "type": "text",
+   "kind": "mirror",
+   "title": "Apne ghar mein hi dekho.",
+   "body": "Pinky ke papa 30 saal se\ngaadi chala rahe hain.\nCall aaye toh: indicator,\nside mein gaadi, phir baat.\nJaldi kisi ko nahi hoti."
+  },
+  {
+   "type": "text",
+   "kind": "rule",
+   "title": "Drive karte waqt phone nahi.",
+   "body": "Call zaroori hai? Side mein ruko.\nMessage wait kar sakta hai.\nGPS pehle set karo,\nphir phone mat chhuo."
+  },
+  {
+   "panel": "posts/nn32/raw/p09.png",
+   "title": "Bunty ka naya style.",
+   "body": "Call aaya toh gaadi side mein, hazard light on, phir baat. \"Bhai, do minute ruk. Safe hai.\"",
+   "rule": true,
+   "y": 90
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "Send karo.",
+    "Us dost ko bhejo jo drive karte waqt phone chalata hai.",
+    "Save karo taaki yaad rahe. Follow @naya.nagrik"
+   ],
+   "faces": [
+    "assets/face_bunty.png",
+    "assets/face_pinky.png"
+   ]
+  }
+ ]
+}
