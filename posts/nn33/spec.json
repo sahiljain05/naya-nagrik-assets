@@ -1,0 +1,17 @@
+{
+ "out": "posts/nn33",
+ "slug": "nn33",
+ "series": "Naya Nagrik #33",
+ "slides": [
+  {"panel": "posts/nn33/raw/p01.png", "title": "ATM ke peeche saans lene wala banda?", "body": "", "y": 90},
+  {"type": "text", "kind": "plain", "title": "Mahine ki pehli tareekh.", "body": "ATM pe line lagi hai.\nBunty ki movie 10 minute mein.\nAage ek uncle, dheere dheere\nbutton daba rahe hain."},
+  {"panel": "posts/nn33/raw/p03.png", "title": "\"Uncle, yahan dabao na.\"", "body": "Bunty cabin ke andar, uncle ke kandhe pe chadha hua. Screen bhi dikh rahi, PIN bhi.", "mistake": true, "y": 90},
+  {"panel": "posts/nn33/raw/p04.png", "title": "Uncle ne card nikaal liya.", "body": "Ghabra ke transaction cancel. \"Beta, baad mein aata hoon.\" Line aur lambi ho gayi.", "mistake": true, "y": 90},
+  {"panel": "posts/nn33/raw/p05.png", "title": "\"Tera PIN koi dekhe toh?\"", "body": "Pinky ne pucha. Bunty ko yaad aaya: koi uska phone jhaanke, tab usse bhi bura lagta hai.", "y": 90},
+  {"type": "text", "kind": "fact", "title": "PIN sirf tumhara hai.", "label": "KYUN ZAROORI HAI?", "body": "Peeche chipka banda\nPIN dekh sakta hai.\nIsliye banks kehte hain:\nPIN daalte waqt keypad dhako,\nkisi ko paas mat aane do.", "small": "Source: RBI aur banks ki ATM safety advice"},
+  {"type": "text", "kind": "mirror", "title": "Apne ghar mein hi dekho.", "body": "Pinky ki dadi, 75 saal ki.\nATM mein koi ho toh\nbahar ruk jaati hain.\nWoh nikle, tab andar.\nZero jaldi, full izzat."},
+  {"type": "text", "kind": "rule", "title": "Ek banda, ek cabin.", "body": "Andar koi hai? Bahar ruko.\nLine mein ek haath ki doori.\nScreen ya keypad mat jhaanko.\nMadad karni hai? Pehle poochho."},
+  {"panel": "posts/nn33/raw/p09.png", "title": "Bunty ka naya rule.", "body": "Ab cabin ke bahar wait. Uncle nikle toh bola: \"Aaram se, uncle.\" Uncle muskuraaye.", "rule": true, "y": 90},
+  {"type": "cta", "lines": ["Send karo.", "Us dost ko bhejo jo ATM pe peeche chipak ke khada hota hai.", "Save karo taaki yaad rahe. Follow @naya.nagrik"], "faces": ["assets/face_bunty.png", "assets/face_pinky.png"]}
+ ]
+}
