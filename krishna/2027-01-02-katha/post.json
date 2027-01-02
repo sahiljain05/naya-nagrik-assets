@@ -1,0 +1,49 @@
+{
+ "handle": "@krishna.speaks.truth",
+ "katha": "Katha 40",
+ "tag": "📜 महाभारत · सभा पर्व",
+ "slides": [
+  {
+   "crop": "full",
+   "hi": "शकुनि के पासे हड्डियों के? ग्रंथ क्या कहता है?",
+   "en": "Were Shakuni's dice really made of bones?"
+  },
+  {
+   "crop": "mid",
+   "label": "आपने सुना है",
+   "hi": "कहानी कहती है: शकुनि के परिवार को क़ैद में भूखा रखा गया। पिता की हड्डियों से पासे बने, जो हमेशा शकुनि का कहा मानते थे।",
+   "en": "The popular tale: Shakuni's family was starved in prison. His father's bones became dice that always obeyed him."
+  },
+  {
+   "crop": "left",
+   "label": "ग्रंथ क्या कहता है",
+   "chip": "📜 सभा पर्व · खंड 47",
+   "hi": "व्यास की महाभारत में न क़ैद है, न हड्डियाँ। शकुनि खुद कहता है: पासों के खेल में धरती पर मेरी बराबरी कोई नहीं कर सकता।",
+   "en": "Vyasa's text has no prison and no bones. Shakuni simply says: no one on earth can match me at dice."
+  },
+  {
+   "crop": "right",
+   "label": "मोड़",
+   "chip": "📜 भीष्म पर्व · खंड 91",
+   "hi": "और भूखे मरे भाई? ग्रंथ में शकुनि के भाई कुरुक्षेत्र में कौरवों की ओर से लड़ते हैं। शकुनि का मक़सद बदला नहीं, दुर्योधन का साथ है।",
+   "en": "And the starved brothers? In the text they fight for the Kauravas at Kurukshetra. Shakuni's aim isn't revenge; he stands with Duryodhana."
+  },
+  {
+   "crop": "full",
+   "label": "अंत",
+   "chip": "📜 सभा पर्व · खंड 47",
+   "hi": "उसका असली दाँव जादू नहीं था। वह जानता था: युधिष्ठिर को जुआ प्रिय है, पर खेलना आता नहीं, और बुलावा वे ठुकरा नहीं पाएँगे।",
+   "en": "His real trick wasn't magic. He knew Yudhishthira loved dice, played badly, and wouldn't refuse the invitation."
+  }
+ ],
+ "lesson": {
+  "hi": "जो आपकी कमज़ोरी जानता है, उसे किसी जादू की ज़रूरत नहीं। अपनी कमज़ोरी पहचानें, इससे पहले कि कोई और पहचान ले।",
+  "en": "Someone who knows your weakness needs no magic. Know yours before someone else does."
+ },
+ "tomorrow": {
+  "hi": "कल Katha 41: एक और मशहूर कथा, ग्रंथ की कसौटी पर",
+  "en": "Tomorrow: another famous story, checked against the text"
+ },
+ "question": "आपने कौन-सा version सुना था — हड्डियों वाला या ग्रंथ वाला?",
+ "send_hi": "इसे उसे भेजें जिसने शकुनि के जादुई पासों की कहानी सुनी है"
+}
